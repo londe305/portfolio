@@ -1,5 +1,16 @@
 [
   {
+    "id": "259243c742ec04c6",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-11-28T17:45:59.000Z",
+    "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application syste",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "2607e0272e790e8e",
     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
     "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
@@ -757,6 +768,17 @@
     "severity": "normal"
   },
   {
+    "id": "7968afa19ba35d1b",
+    "title": "AI Is Exposing Problems Security Has Lived With for Years",
+    "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-11-25T14:06:06.000Z",
+    "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "7c0a3009349718ce",
     "title": "Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing",
     "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
@@ -1115,6 +1137,17 @@
     "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
     "cveIds": [],
     "severity": "normal"
+  },
+  {
+    "id": "cd4d25c27a801ea8",
+    "title": "What Chasing the Holy Grail of Hacking Was Like",
+    "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-11-24T23:30:19.000Z",
+    "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+    "cveIds": [],
+    "severity": "critical"
   },
   {
     "id": "5a7ed17eceba38be",
@@ -2327,27 +2360,5 @@
     "summary": "The FBI is investigating an apparent hack of a national law enforcement database that it maintains.\nThe post FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says appeared first on SecurityWeek.",
     "cveIds": [],
     "severity": "normal"
-  },
-  {
-    "id": "9f2af01a2aa93e76",
-    "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-    "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-21T22:59:58.000Z",
-    "summary": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "1e1dbef95d66a94a",
-    "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-    "link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-21T18:01:58.000Z",
-    "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration informatio",
-    "cveIds": [],
-    "severity": "critical"
   }
 ]
