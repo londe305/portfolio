@@ -1,5 +1,27 @@
 [
   {
+    "id": "29b054e24c462f45",
+    "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+    "link": "https://isc.sans.edu/diary/rss/33556",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-11-29T21:02:10.000Z",
+    "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "81aea015568fb652",
+    "title": "Defending against ARTEX with Microsoft Perception",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+    "source": "Microsoft Security Blog",
+    "category": "vendor",
+    "pubDate": "2026-11-29T18:15:41.000Z",
+    "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes.\nThe post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security B",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "00939d404edad11c",
     "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
     "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
@@ -2347,28 +2369,6 @@
     "category": "advisory",
     "pubDate": "2026-11-23T00:00:00.000Z",
     "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "e84afceb005f0d48",
-    "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-22T18:45:37.000Z",
-    "summary": "GL.iNet has confirmed that hackers exploited a vulnerability in its cloud remote management services to install custom malware on customers' routers and KVM devices, with some affected users reporting backdoors and reverse shells giving rem",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "f6ee8bdc262f5053",
-    "title": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
-    "link": "https://isc.sans.edu/diary/rss/33530",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-11-22T18:40:18.000Z",
-    "summary": "BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023.",
     "cveIds": [],
     "severity": "normal"
   }
