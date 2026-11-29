@@ -2327,38 +2327,5 @@
     "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
     "cveIds": [],
     "severity": "normal"
-  },
-  {
-    "id": "78074d39dfa2deb1",
-    "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-    "link": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-22T05:06:55.000Z",
-    "summary": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week.\n\nSome of the stolen requests were flagged as Zero ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "0be8ff22df4a77bf",
-    "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-    "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-22T05:03:41.000Z",
-    "summary": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it.\n\nGhostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScr",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "aeb7ef21f8ed11a6",
-    "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says",
-    "link": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-11-22T00:53:02.000Z",
-    "summary": "The FBI is investigating an apparent hack of a national law enforcement database that it maintains.\nThe post FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
   }
 ]
