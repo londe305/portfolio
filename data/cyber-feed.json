@@ -1,5 +1,71 @@
 [
   {
+    "id": "00939d404edad11c",
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-11-29T15:16:42.000Z",
+    "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "efd756497fadcc75",
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+    "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-11-29T14:20:29.000Z",
+    "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly cred",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "c7cbc2a21f73753c",
+    "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+    "link": "https://isc.sans.edu/diary/rss/33544",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-11-29T09:24:12.000Z",
+    "summary": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "420db5dbddf40365",
+    "title": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+    "link": "https://isc.sans.edu/diary/rss/33542",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-11-29T09:23:32.000Z",
+    "summary": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "f7561e1d6c4e36d7",
+    "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+    "link": "https://isc.sans.edu/diary/rss/33540",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-11-29T09:21:14.000Z",
+    "summary": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "8ca8ad8d11133602",
+    "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+    "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-11-29T08:30:58.000Z",
+    "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.\nThe post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWee",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "259243c742ec04c6",
     "title": "College Board confirms data breach after unauthorized password changes",
     "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -2303,28 +2369,6 @@
     "category": "advisory",
     "pubDate": "2026-11-22T18:40:18.000Z",
     "summary": "BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "855a50efe0f3bb9d",
-    "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-    "link": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-22T15:43:04.000Z",
-    "summary": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "2361e0929a29e0d7",
-    "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-    "link": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-22T15:15:25.000Z",
-    "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
     "cveIds": [],
     "severity": "normal"
   }
