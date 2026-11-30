@@ -1,5 +1,27 @@
 [
   {
+    "id": "3d5994da4325ada8",
+    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+    "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-11-30T05:46:07.000Z",
+    "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerab",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "2c2e2f8ce55d7f6a",
+    "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
+    "link": "https://isc.sans.edu/diary/rss/33558",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-11-30T02:00:03.000Z",
+    "summary": "",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "29b054e24c462f45",
     "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
     "link": "https://isc.sans.edu/diary/rss/33556",
@@ -2261,115 +2283,5 @@
     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned federal agencies that attackers are now exploiting a recently patched critical Cisco Expressway vulnerability in the wild. [...]",
     "cveIds": [],
     "severity": "critical"
-  },
-  {
-    "id": "4a7e4b34034f604c",
-    "title": "ISC Stormcast For Monday, November 23rd, 2026 https://isc.sans.edu/podcastdetail/10190, (Mon, Nov 23rd)",
-    "link": "https://isc.sans.edu/diary/rss/33548",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-11-23T02:00:04.000Z",
-    "summary": "",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9d0380ff58d05fbc",
-    "title": "Multiples vulnérabilités dans Roundcube Webmail (23 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1602/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-23T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans Roundcube Webmail. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confident",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "39d3bcc791d5b339",
-    "title": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-23T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "40583d75ec25fd51",
-    "title": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-23T00:00:00.000Z",
-    "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9eb25df6c4703a6c",
-    "title": "Vulnérabilité dans Mattermost Server (23 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-23T00:00:00.000Z",
-    "summary": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "ff8cda48537bdedd",
-    "title": "Multiples vulnérabilités dans MongoDB (23 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-23T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des d",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "cc9ad7c438944e52",
-    "title": "Multiples vulnérabilités dans les produits Synology (23 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-23T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confi",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "bbdebeb656ab5224",
-    "title": "Multiples vulnérabilités dans SPIP (23 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1599/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-23T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une injection de code indirecte à distance (XSS) et une injection de requêtes illégitimes par rebond (CSRF).",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "3f5d91dacf89c80b",
-    "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (23 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1600/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-23T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "4e95a7a545023af7",
-    "title": "Vulnérabilité dans Laravel (23 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1601/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-23T00:00:00.000Z",
-    "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
-    "cveIds": [],
-    "severity": "normal"
   }
 ]
