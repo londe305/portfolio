@@ -1,5 +1,315 @@
 [
   {
+    "id": "3aae7f73c26836d7",
+    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+    "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-04T08:54:17.000Z",
+    "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million.\nThe post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWe",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e4c28b463b9e6f42",
+    "title": "Woolworths discloses data breach affecting 14 million Australians",
+    "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-04T08:38:40.000Z",
+    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "1e6bab83f990ca0c",
+    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+    "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-04T08:02:45.000Z",
+    "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.\nThe post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "924e41f241bd22b9",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-04T07:37:14.000Z",
+    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "d90d73473f8a4743",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-04T07:26:58.000Z",
+    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.\n\nThe technique ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "f826bc33c8c8176e",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-04T07:08:57.000Z",
+    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the schem",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "00eb51171ea8a03c",
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-04T04:19:14.000Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux t",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "4f71df926cda5635",
+    "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+    "link": "https://isc.sans.edu/diary/rss/33574",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-04T02:30:12.000Z",
+    "summary": "",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "c7c62d4ce62d0947",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-04T01:08:48.000Z",
+    "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "441d9def7ea5ce0a",
+    "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+    "link": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+    "source": "Palo Alto Unit 42",
+    "category": "vendor",
+    "pubDate": "2026-12-03T23:00:13.000Z",
+    "summary": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways.\nThe post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "7689f1d56a2e238c",
+    "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+    "link": "https://isc.sans.edu/diary/rss/33568",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-03T22:54:45.000Z",
+    "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "c304995626e05274",
+    "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+    "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-03T22:51:31.000Z",
+    "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "ef77bd9e0205538a",
+    "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+    "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-03T22:27:31.000Z",
+    "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "8d874a183ff43976",
+    "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-03T22:14:03.000Z",
+    "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "7545287f0d708230",
+    "title": "American Bar Association battles AI-powered cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-03T21:39:06.000Z",
+    "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "6107bed1cb4b6bcf",
+    "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
+    "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-03T21:23:04.000Z",
+    "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "9f890f5790486a08",
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-03T21:04:26.000Z",
+    "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "b6b9a3276aa8ab3c",
+    "title": "What We Missed: 1Password Breached Via GitHub Account",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-03T20:50:06.000Z",
+    "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "af273c212a774027",
+    "title": "European Commission: Meta likely broke the law by allowing scam ads",
+    "link": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-03T20:18:00.000Z",
+    "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "13f39e10910aca65",
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-03T19:21:39.000Z",
+    "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "3630b576233fce33",
+    "title": "The Good Chocolate",
+    "link": "https://blog.talosintelligence.com/the-good-chocolate/",
+    "source": "Cisco Talos",
+    "category": "vendor",
+    "pubDate": "2026-12-03T19:00:00.000Z",
+    "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "bfc8b50758ad7c26",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-03T18:23:43.000Z",
+    "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated ",
+    "cveIds": [
+      "CVE-2026-139281"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "8ec3d30069e3d515",
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-03T17:45:35.000Z",
+    "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\nSome are using AI ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "a343d4849828a53b",
+    "title": "Port of Rotterdam investigating theft of employee data",
+    "link": "https://therecord.media/rotterdam-port-cyberattack-data",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-03T17:45:00.000Z",
+    "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "958f70a8eb98c649",
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-03T17:43:10.000Z",
+    "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement ",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "a6e8cbd7c6ce9b77",
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-03T17:24:41.000Z",
+    "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.\n\nThe campaign, acc",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e1d559ef09a52fd4",
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-03T17:04:49.000Z",
+    "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\n\nThe servers pose as tools for the Lighter and Aster crypt",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "ec551370b659d1c3",
+    "title": "What’s new in Microsoft Security: December 2026",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+    "source": "Microsoft Security Blog",
+    "category": "vendor",
+    "pubDate": "2026-12-03T17:00:00.000Z",
+    "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.\nThe post What’s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "bc8757e404d2053e",
     "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
     "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
@@ -9,17 +319,6 @@
     "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.\nThe post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek.",
     "cveIds": [],
     "severity": "critical"
-  },
-  {
-    "id": "7689f1d56a2e238c",
-    "title": "&#x3f;Yes&#x21;&#x3f;: A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-    "link": "https://isc.sans.edu/diary/rss/33568",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-03T16:26:17.000Z",
-    "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot",
-    "cveIds": [],
-    "severity": "normal"
   },
   {
     "id": "a0af4d166778520a",
@@ -174,6 +473,19 @@
     "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data.\nThe post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek.",
     "cveIds": [],
     "severity": "critical"
+  },
+  {
+    "id": "2d0677088b68e20a",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": "CISA",
+    "category": "advisory",
+    "pubDate": "2026-12-03T12:00:00.000Z",
+    "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability\nThis type of vulnerability is a frequen",
+    "cveIds": [
+      "CVE-2026-87887"
+    ],
+    "severity": "cve"
   },
   {
     "id": "0042b773395af905",
@@ -434,7 +746,7 @@
   },
   {
     "id": "2b66ce5fd055624e",
-    "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+    "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
     "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
     "source": "Dark Reading",
     "category": "news",
@@ -566,7 +878,7 @@
   },
   {
     "id": "be34730964e6aa0b",
-    "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+    "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
     "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
     "source": "Dark Reading",
     "category": "news",
@@ -869,6 +1181,17 @@
     "category": "news",
     "pubDate": "2026-12-01T21:59:05.000Z",
     "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e6e36879327c176a",
+    "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+    "link": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+    "source": "Palo Alto Unit 42",
+    "category": "vendor",
+    "pubDate": "2026-12-01T21:45:59.000Z",
+    "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment.\nThe post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Deci",
     "cveIds": [],
     "severity": "normal"
   },
@@ -2233,282 +2556,5 @@
     "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
     "cveIds": [],
     "severity": "critical"
-  },
-  {
-    "id": "564b5565654ac562",
-    "title": "100,000 Potentially Impacted by Colorado Data Breach",
-    "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-11-27T09:30:54.000Z",
-    "summary": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.\nThe post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "99bc87f8212c6dd2",
-    "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-    "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-27T09:29:30.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.\n\n\"Evidence indicates that malicious files were",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "05f4c13650df3f7c",
-    "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T09:08:16.000Z",
-    "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "15e93fc59e91b640",
-    "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-    "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T08:06:58.000Z",
-    "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-    "cveIds": [
-      "CVE-2026-99362"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "c51ad7ce4d32c740",
-    "title": "Hex Package Manager Warns of Potential Data Breach",
-    "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-11-27T07:44:49.000Z",
-    "summary": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged.\nThe post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityW",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "62ce00fb3a46f09e",
-    "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-    "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-11-27T07:36:14.000Z",
-    "summary": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code.\nThe post SAP Confirms Cyberattack, Source Code Reportedly Compromised   appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "bdba96d745bb1de4",
-    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-    "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-27T06:04:20.000Z",
-    "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.\n\nThree of the attacks targeted cri",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "706168821faab9b6",
-    "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-    "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-27T05:48:20.000Z",
-    "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit, which has yet to be assigned a CVE iden",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "6052fc8ed1991f26",
-    "title": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "76be5ce26807ec75",
-    "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "b692e8a4c70e8ba6",
-    "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "10767ddfae6ccacf",
-    "title": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "4832539171d5c6fc",
-    "title": "Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans SolarWinds Serv-U. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "de0ed9bd91714b1c",
-    "title": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de req",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "7df4c9913553b60b",
-    "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "1ddf073fd50698ea",
-    "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à dis",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "da87b6bb5d9e8831",
-    "title": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des donné",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "0fe38e6960521bd1",
-    "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "f35e516ce2ee22dd",
-    "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidenti",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "f9571136225a9842",
-    "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
-    "link": "https://therecord.media/france-afp-hit-by-cyberattack",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "French international news agency Agence France-Presse was hit by a cyberattack Thursday, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "875b913eba1346d0",
-    "title": "British government takes services offline following ‘cyber incident’",
-    "link": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "summary": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "e0bf93ab8a32087a",
-    "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-    "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-26T21:06:22.000Z",
-    "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "2cde4a64c5deb9d2",
-    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-    "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-26T19:39:57.000Z",
-    "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what i",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "1c0fdc3979bbc9ce",
-    "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-    "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-26T17:58:42.000Z",
-    "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "42756c94ced72ba9",
-    "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-    "link": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-26T17:15:27.000Z",
-    "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-    "cveIds": [],
-    "severity": "normal"
   }
 ]
