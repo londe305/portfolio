@@ -1,5 +1,321 @@
 [
   {
+    "id": "53cd409a3d55a833",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-04T19:18:19.000Z",
+    "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+    "cveIds": [
+      "CVE-2026-136858"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "7697a23da5fab55c",
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-04T18:09:49.000Z",
+    "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d5b6592f6215bbb0",
+    "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+    "link": "https://therecord.media/artificial-intelligence-doj-regulation",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-04T17:30:00.000Z",
+    "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deplo",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "8d50f433820ea2af",
+    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+    "link": "https://isc.sans.edu/diary/rss/33576",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-04T17:26:31.000Z",
+    "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java",
+    "cveIds": [
+      "CVE-2026-114938"
+    ],
+    "severity": "cve"
+  },
+  {
+    "id": "8c7df99845ca3be9",
+    "title": "DoorDash says AI tools used to steal user data",
+    "link": "https://therecord.media/doordash-data-breach-used-ai-tools",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-04T16:47:00.000Z",
+    "summary": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "4b3aec135898504e",
+    "title": "November's Outages Are a Resilience Wake-up Call",
+    "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-04T16:25:19.000Z",
+    "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "7609e1ac9654ef9f",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-04T16:16:11.000Z",
+    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, su",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "4edf83fff5e5c78c",
+    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+    "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-04T15:13:53.000Z",
+    "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.\nThe post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hac",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "23bfdd1f01f90530",
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-04T15:00:10.000Z",
+    "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monito",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "7c0dc986abc40285",
+    "title": "Who's Responsible for the AI Agents Running in Your Network?",
+    "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-04T15:00:00.000Z",
+    "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "a16a22d0776552f0",
+    "title": "Texas investigating cyberattack on state environmental agency",
+    "link": "https://therecord.media/texas-cyberattack-environmental-outage",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-04T15:00:00.000Z",
+    "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "1d8e19e4666eaa51",
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-04T14:15:23.000Z",
+    "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "04161675e605193e",
+    "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+    "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-04T14:14:58.000Z",
+    "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "fe635416898ab20d",
+    "title": "Polish public health institute restricts IT access after cyber incident",
+    "link": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-04T14:13:00.000Z",
+    "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "9632142edcad0248",
+    "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+    "link": "https://therecord.media/cryptography-google-chrome-security",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-04T14:00:00.000Z",
+    "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "3d04164c61d01ae6",
+    "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+    "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-04T13:18:36.000Z",
+    "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility.\nThe post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "a2bf04cb1348a148",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-04T13:05:24.000Z",
+    "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "ee7a726909462928",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-04T12:02:04.000Z",
+    "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e5bffe57f495b981",
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "category": "advisory",
+    "pubDate": "2026-12-04T12:00:00.000Z",
+    "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerabilit",
+    "cveIds": [
+      "CVE-2026-80325"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "ccbeed83a0ad6138",
+    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+    "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-04T11:50:11.000Z",
+    "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations.\nThe post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "6b07480ef2f13f43",
+    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-04T11:36:14.000Z",
+    "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\n\nThe company say",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "82a2c6db012cbbd8",
+    "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+    "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-04T11:34:01.000Z",
+    "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.\nThe post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "2bfe74fb19d503b2",
+    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-04T11:01:47.000Z",
+    "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling t",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "7af80f27f51e5828",
+    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+    "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-04T10:51:24.000Z",
+    "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.\nThe post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek.",
+    "cveIds": [
+      "CVE-2026-136858"
+    ],
+    "severity": "cve"
+  },
+  {
+    "id": "05b2285dfdce93b4",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-04T10:50:25.000Z",
+    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "6e430d660a7a7bd7",
+    "title": "UK Advances Targeted Ransomware Payment Ban",
+    "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-04T10:42:06.000Z",
+    "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.\nThe post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "2ce1bfce29ede572",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-04T09:56:39.000Z",
+    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Goo",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "f1026d54089f90ed",
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-04T09:44:22.000Z",
+    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressio",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "3aae7f73c26836d7",
     "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
     "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
@@ -12,12 +328,12 @@
   },
   {
     "id": "e4c28b463b9e6f42",
-    "title": "Woolworths discloses data breach affecting 14 million Australians",
+    "title": "Woolworths discloses data breach affecting up to 14 million Australians",
     "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
     "source": "BleepingComputer",
     "category": "news",
     "pubDate": "2026-12-04T08:38:40.000Z",
-    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
     "cveIds": [],
     "severity": "critical"
   },
@@ -150,6 +466,17 @@
     "category": "news",
     "pubDate": "2026-12-03T22:14:03.000Z",
     "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "fd6efd20b3ef8b57",
+    "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+    "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-03T21:47:22.000Z",
+    "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
     "cveIds": [],
     "severity": "normal"
   },
@@ -679,6 +1006,17 @@
     "severity": "normal"
   },
   {
+    "id": "51b8c4551064393f",
+    "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-03T00:00:00.000Z",
+    "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "d872f2acc57e1353",
     "title": "Perspectives on the Cryptographic Threat Horizon",
     "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
@@ -1137,6 +1475,83 @@
     "category": "advisory",
     "pubDate": "2026-12-02T02:00:02.000Z",
     "summary": "",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "52d927c476387518",
+    "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "summary": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "20603299a3b12597",
+    "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "95846bfe6313ed65",
+    "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "summary": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "ad7e70998def0bbe",
+    "title": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécuri",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "b0297c18e81e4441",
+    "title": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "summary": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e5ca9594fc237110",
+    "title": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des donn",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "4c85798986f0694d",
+    "title": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intég",
     "cveIds": [],
     "severity": "normal"
   },
@@ -1733,6 +2148,50 @@
     "category": "advisory",
     "pubDate": "2026-12-01T00:00:00.000Z",
     "summary": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'inté",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "8282fc0e9b01d847",
+    "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "3e34af082307783c",
+    "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d058e61e6ee46fce",
+    "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e2256d5019097d3e",
+    "title": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+    "source": "CERT-FR (avis)",
+    "category": "advisory",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "summary": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
     "cveIds": [],
     "severity": "normal"
   },
@@ -2366,195 +2825,5 @@
     "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly c",
     "cveIds": [],
     "severity": "normal"
-  },
-  {
-    "id": "c33ac200edb1beb1",
-    "title": "pCloud confirms password manager hack after suspicious login alerts",
-    "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T19:26:04.000Z",
-    "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "72cf1a5347d22a62",
-    "title": "New Boston Scientific data breach exposes personal, medical info",
-    "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T18:57:42.000Z",
-    "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "8b62149719af4472",
-    "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-    "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T17:06:13.000Z",
-    "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "f01224df1f54e40b",
-    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-27T16:36:11.000Z",
-    "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.\n\nThe previ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "47ba8e3fb16d19ce",
-    "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-    "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-11-27T15:27:20.000Z",
-    "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "2778b393e6347199",
-    "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-    "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T15:09:40.000Z",
-    "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "96edb4ed0f1cdbb3",
-    "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-    "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T15:00:10.000Z",
-    "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "814d32c90295b943",
-    "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-    "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T14:22:06.000Z",
-    "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "4a82d3723014bbc0",
-    "title": "Japan’s education ministry discloses breach of government procurement system",
-    "link": "https://therecord.media/japan-education-ministry-cyberattack",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-11-27T14:15:00.000Z",
-    "summary": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "9a79f6f175dbf801",
-    "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-    "link": "https://therecord.media/sap-germany-cyberattack-github",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-11-27T13:15:00.000Z",
-    "summary": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "e66a2e1c8c17bc39",
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "source": "CISA",
-    "category": "advisory",
-    "pubDate": "2026-11-27T12:00:00.000Z",
-    "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability\nCVE-2026-129243 OSGeo GeoServer Incorrect A",
-    "cveIds": [
-      "CVE-2026-120705",
-      "CVE-2026-129243"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "4895aa5a5bc0ae74",
-    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-27T11:49:34.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrusion, according to eSentire, begins with ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "7b714952d08e1b2f",
-    "title": "Microsoft removes WSUS server role in Windows Server 2028",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T11:18:36.000Z",
-    "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "db4a5f90bd411011",
-    "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-    "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-11-27T11:00:00.000Z",
-    "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. \nThe post In Other News: Tanker Cyberattacks, EU Quantum A",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "415efee3262bc9c4",
-    "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-    "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-27T10:32:18.000Z",
-    "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is a",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "30a43f231a877acd",
-    "title": "Drupal warns of new site takeover flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T10:10:15.000Z",
-    "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "34ba075e7282f4ea",
-    "title": "SAP confirms security incident after suspicious GitHub activity",
-    "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-27T09:56:36.000Z",
-    "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-    "cveIds": [],
-    "severity": "critical"
   }
 ]
