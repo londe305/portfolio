@@ -1,5 +1,71 @@
 [
   {
+    "id": "9b8de0da4a23b9c1",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-05T19:29:11.000Z",
+    "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "9926459b9adc0e53",
+    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+    "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-05T18:48:22.000Z",
+    "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.\nThe post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "50afcaf81d82fd0a",
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-05T18:12:30.000Z",
+    "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in so",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "adfec11ac3ac94f2",
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-05T17:28:53.000Z",
+    "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campai",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "3a40f2d15c4d6348",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-05T15:05:15.000Z",
+    "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "09ee055036343232",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-05T14:10:19.000Z",
+    "summary": "[...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "2ce1bfce29ede572",
     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
     "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
@@ -99,6 +165,28 @@
       "CVE-2026-136858"
     ],
     "severity": "critical"
+  },
+  {
+    "id": "a6a8896269f952a5",
+    "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+    "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-04T18:59:17.000Z",
+    "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "19945d1a6ce4dfc0",
+    "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+    "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-04T18:15:04.000Z",
+    "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+    "cveIds": [],
+    "severity": "normal"
   },
   {
     "id": "7697a23da5fab55c",
@@ -2867,28 +2955,6 @@
     "category": "news",
     "pubDate": "2026-11-29T08:30:58.000Z",
     "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.\nThe post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWee",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "259243c742ec04c6",
-    "title": "College Board confirms data breach after unauthorized password changes",
-    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-28T17:45:59.000Z",
-    "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application syste",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "2607e0272e790e8e",
-    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-    "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-28T15:32:49.000Z",
-    "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
     "cveIds": [],
     "severity": "critical"
   }
