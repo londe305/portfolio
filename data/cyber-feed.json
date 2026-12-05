@@ -1,5 +1,60 @@
 [
   {
+    "id": "2ce1bfce29ede572",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-05T11:17:01.000Z",
+    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Goo",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "615036abdf2c70e1",
+    "title": "The State of Cybersecurity in the Age of AI",
+    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-05T11:16:48.000Z",
+    "summary": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack su",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d4d78b40951e2af8",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-05T11:04:59.000Z",
+    "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam in August 2026 i",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "bf5b1116b5d1b399",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-05T05:55:22.000Z",
+    "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatori",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "a1ce6eda0fee6ace",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-05T05:51:09.000Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities ",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "524e2ebfc0379675",
     "title": "G.SKILL website hacked to distribute malware in software downloads",
     "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -325,17 +380,6 @@
     "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.\nThe post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek.",
     "cveIds": [],
     "severity": "critical"
-  },
-  {
-    "id": "2ce1bfce29ede572",
-    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-04T09:56:39.000Z",
-    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Goo",
-    "cveIds": [],
-    "severity": "normal"
   },
   {
     "id": "f1026d54089f90ed",
@@ -2847,16 +2891,5 @@
     "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
     "cveIds": [],
     "severity": "critical"
-  },
-  {
-    "id": "ed56aac972a34714",
-    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-    "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-28T08:08:11.000Z",
-    "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly c",
-    "cveIds": [],
-    "severity": "normal"
   }
 ]
