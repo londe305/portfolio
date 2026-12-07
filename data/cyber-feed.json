@@ -1,5 +1,167 @@
 [
   {
+    "id": "7e60609c372dfc05",
+    "title": "US Power Giant NRG Reveals Customer Data Theft",
+    "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-07T12:49:10.000Z",
+    "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.\nThe post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "09617e01f3be70cd",
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-07T12:21:42.000Z",
+    "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d3d95ed5dab4dd97",
+    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+    "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-07T12:00:38.000Z",
+    "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems.\nThe post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "ec95402e44e0fdfc",
+    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-07T11:39:40.000Z",
+    "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents,",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "615ac2f8fed830af",
+    "title": "NRG Energy discloses data breach exposing customer information",
+    "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-07T11:18:27.000Z",
+    "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "20a6c5ae21f5ffdb",
+    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+    "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-07T11:03:36.000Z",
+    "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.\nThe post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek.",
+    "cveIds": [
+      "CVE-2026-139934"
+    ],
+    "severity": "cve"
+  },
+  {
+    "id": "ade8d39d12cc983f",
+    "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+    "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-07T10:49:47.000Z",
+    "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.\nThe post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "32fe12d25744d19e",
+    "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+    "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-07T09:35:00.000Z",
+    "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.\nThe post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on S",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e7d777eff5f3fd49",
+    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-07T09:34:17.000Z",
+    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+    "cveIds": [
+      "CVE-2026-139934"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "db9c48056cd7ae76",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-07T08:30:41.000Z",
+    "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "a4330164b88186ce",
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-07T08:28:10.000Z",
+    "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) target",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "bd7c44a80819f426",
+    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+    "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-07T07:48:45.000Z",
+    "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.\nThe post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "21cec637880ad0d7",
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-07T06:16:21.000Z",
+    "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email can run malicious JavaScript in the read",
+    "cveIds": [
+      "CVE-2026-145693"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "a8d91b3007eaadab",
+    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+    "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-07T05:42:14.000Z",
+    "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.\n\nThe vulnerability, tracked as CVE-2026-129817, carries a CVSS sco",
+    "cveIds": [
+      "CVE-2026-129817"
+    ],
+    "severity": "critical"
+  },
+  {
     "id": "31471b95732d5880",
     "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
     "link": "https://isc.sans.edu/diary/rss/33580",
@@ -2735,161 +2897,5 @@
     "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
     "cveIds": [],
     "severity": "normal"
-  },
-  {
-    "id": "e8786a8927fc2dd3",
-    "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-30T12:39:54.000Z",
-    "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "b831fe007cf6ea92",
-    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-    "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-30T12:23:02.000Z",
-    "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.\n\nThe maintainers disc",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "f4a18e057393d37e",
-    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-    "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-30T12:04:14.000Z",
-    "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its ab",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "abe2cb94c351aff7",
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "source": "CISA",
-    "category": "advisory",
-    "pubDate": "2026-11-30T12:00:00.000Z",
-    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generato",
-    "cveIds": [
-      "CVE-2026-61500"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "cf153f4c073b254d",
-    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-    "source": "CISA",
-    "category": "advisory",
-    "pubDate": "2026-11-30T12:00:00.000Z",
-    "summary": "Purpose\nCISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber ca",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "ca4672140bbbae46",
-    "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-    "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-11-30T12:00:00.000Z",
-    "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption.\nThe post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "8447ac01055b9cd8",
-    "title": "Com group leader gets 14.5 years for blackmailing young girls",
-    "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-30T11:24:10.000Z",
-    "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "1a7aa26c3e9193a4",
-    "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-    "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-30T10:43:14.000Z",
-    "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.\n\nIn local testing",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "a16c980f95350e8f",
-    "title": "RuneScape dev discloses breach, warns players to change passwords",
-    "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-30T10:10:14.000Z",
-    "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "4fbf34829f3683df",
-    "title": "Boston Scientific Data Breach Exposes 177,000 People",
-    "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-11-30T10:02:45.000Z",
-    "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. \nThe post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "5d885b0f565e29e0",
-    "title": "easyDNS data breach exposes customer personal info, AWS keys",
-    "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-11-30T08:53:56.000Z",
-    "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "53c93a9854fb470c",
-    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-    "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-30T08:51:11.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9413ce11cce457bd",
-    "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-    "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-11-30T08:22:53.000Z",
-    "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack.\nThe post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "3d5994da4325ada8",
-    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-    "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-11-30T05:46:07.000Z",
-    "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerab",
-    "cveIds": [],
-    "severity": "critical"
   }
 ]
