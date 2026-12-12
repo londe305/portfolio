@@ -1,5 +1,96 @@
 [
   {
+    "id": "45b7d51f5c3cf2f8",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-12T14:10:19.000Z",
+    "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections mu",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "eb9f99f2e292be02",
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-12T11:48:35.000Z",
+    "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older t",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "9fa4544099130afd",
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-12T10:53:27.000Z",
+    "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It ha",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "a998381d83f78eed",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-12T10:10:06.000Z",
+    "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "0bfc6bbd43947e5f",
+    "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+    "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-12T10:06:50.000Z",
+    "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.\nThe post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d304b035c868e58d",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-12T09:44:28.000Z",
+    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBec",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "48aed1f145d62d90",
+    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "source": "Microsoft Security Blog",
+    "category": "vendor",
+    "pubDate": "2026-12-12T03:20:24.000Z",
+    "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive fram",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "da14fd7895190653",
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+    "source": "Microsoft Security Blog",
+    "category": "vendor",
+    "pubDate": "2026-12-11T21:40:18.000Z",
+    "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.\nThe post Critical ASP.NET",
+    "cveIds": [
+      "CVE-2026-142748",
+      "CVE-2026-105519"
+    ],
+    "severity": "critical"
+  },
+  {
     "id": "170d055c07313449",
     "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
     "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
@@ -3451,72 +3542,6 @@
     "category": "news",
     "pubDate": "2026-12-05T15:05:15.000Z",
     "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "09ee055036343232",
-    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-    "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-05T14:10:19.000Z",
-    "summary": "[...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "2ce1bfce29ede572",
-    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-05T11:17:01.000Z",
-    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Goo",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "615036abdf2c70e1",
-    "title": "The State of Cybersecurity in the Age of AI",
-    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-05T11:16:48.000Z",
-    "summary": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack su",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "d4d78b40951e2af8",
-    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-05T11:04:59.000Z",
-    "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam in August 2026 i",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "bf5b1116b5d1b399",
-    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-05T05:55:22.000Z",
-    "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatori",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "a1ce6eda0fee6ace",
-    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-05T05:51:09.000Z",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities ",
     "cveIds": [],
     "severity": "critical"
   }
