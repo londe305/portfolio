@@ -1,5 +1,27 @@
 [
   {
+    "id": "d39a5d4bbfae4ef8",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-12T17:50:56.000Z",
+    "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "eb2a7f886e20d335",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-12T15:16:54.000Z",
+    "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [..",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "45b7d51f5c3cf2f8",
     "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
     "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
@@ -180,7 +202,7 @@
   },
   {
     "id": "96c47fcb07e8706c",
-    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
     "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
     "source": "Palo Alto Unit 42",
     "category": "vendor",
@@ -3476,72 +3498,6 @@
     "category": "news",
     "pubDate": "2026-12-06T15:13:25.000Z",
     "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "8483b137831ad3cf",
-    "title": "Mixpanel discloses new security breach impacting customers",
-    "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-05T20:33:30.000Z",
-    "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "9b8de0da4a23b9c1",
-    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-    "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-05T19:29:11.000Z",
-    "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9926459b9adc0e53",
-    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-    "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-05T18:48:22.000Z",
-    "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.\nThe post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "50afcaf81d82fd0a",
-    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-05T18:12:30.000Z",
-    "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in so",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "adfec11ac3ac94f2",
-    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-05T17:28:53.000Z",
-    "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campai",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "3a40f2d15c4d6348",
-    "title": "GL.iNet admits using reverse shells on routers during breach response",
-    "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-05T15:05:15.000Z",
-    "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
     "cveIds": [],
     "severity": "critical"
   }
