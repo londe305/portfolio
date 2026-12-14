@@ -1,5 +1,238 @@
 [
   {
+    "id": "31e7110cd77f6797",
+    "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+    "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-14T13:30:05.000Z",
+    "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution.\nThe post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek.",
+    "cveIds": [
+      "CVE-2026-140097"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "bd2589ec1f3a06dd",
+    "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+    "link": "https://therecord.media/poland-airline-cyberattack-europe",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-14T13:15:00.000Z",
+    "summary": "LOT Polish Airlines, confirmed over the weekend that hackers stole customer data after compromising a third-party supplier — the latest in a string of cyber incidents affecting the European aviation industry.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "2c60047e90684b90",
+    "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-14T12:53:26.000Z",
+    "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "3c502d57a017c198",
+    "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+    "link": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-14T12:53:15.000Z",
+    "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. \nThe post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "1ac1c1c88ca960d7",
+    "title": "MedCom Solutions Data Breach Affects 500,000 People",
+    "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-14T12:19:01.000Z",
+    "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider.\nThe post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "6e879cc02750c3e2",
+    "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+    "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-14T12:06:52.000Z",
+    "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information.\nThe post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "b498d000705fa838",
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-14T11:46:23.000Z",
+    "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "7c671f72088225d3",
+    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+    "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-14T11:40:03.000Z",
+    "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged ide",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "5ff47bf4859482d9",
+    "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+    "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-14T11:03:06.000Z",
+    "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS.\nThe post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "e79eb756a4d3f885",
+    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+    "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-14T10:59:08.000Z",
+    "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.\n\nThe malware gave a potential attacker a way into ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "35d88e5af934db76",
+    "title": "Deloitte discloses data breach affecting employee payroll info",
+    "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-14T10:40:07.000Z",
+    "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "e783a32bf3059e9f",
+    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-14T10:03:00.000Z",
+    "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known a",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "fc1e3e0a311a4030",
+    "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+    "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-14T09:28:23.000Z",
+    "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.\n\n\"Effective 1 January 2027, the app providers are require",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "f6507bc35208c30a",
+    "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+    "link": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-14T09:26:25.000Z",
+    "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity.\nThe post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "0d972e5b3035891f",
+    "title": "Five European Airlines Disclose Customer Data Breaches",
+    "link": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-14T09:02:47.000Z",
+    "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines.\nThe post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "17c50380101bd944",
+    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-14T08:44:29.000Z",
+    "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "3e56e12bb5cf3228",
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-14T07:57:25.000Z",
+    "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Code",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "42c9ac6e168d1465",
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-14T07:48:35.000Z",
+    "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are b",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "06a85b7f21924239",
+    "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
+    "link": "https://isc.sans.edu/diary/rss/33622",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-14T06:30:32.000Z",
+    "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "12d89a5bb6f319a7",
+    "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+    "link": "https://isc.sans.edu/diary/rss/33620",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-14T02:00:02.000Z",
+    "summary": "",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "a02c7138c441d42c",
+    "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+    "link": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "ee9febba20f1564c",
     "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
     "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -163,7 +396,7 @@
     "source": "Dark Reading",
     "category": "news",
     "pubDate": "2026-12-11T21:13:30.000Z",
-    "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+    "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
     "cveIds": [],
     "severity": "critical"
   },
@@ -266,7 +499,7 @@
     "source": "Dark Reading",
     "category": "news",
     "pubDate": "2026-12-11T18:24:17.000Z",
-    "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+    "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
     "cveIds": [],
     "severity": "normal"
   },
@@ -3200,293 +3433,6 @@
     "category": "news",
     "pubDate": "2026-12-07T13:44:30.000Z",
     "summary": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusio",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "b9d4193a2377062f",
-    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-    "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-07T13:25:47.000Z",
-    "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.\nThe post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "4df7c60d90c6e996",
-    "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-    "link": "https://therecord.media/lg-energy-cyberattack-factories",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-07T13:00:00.000Z",
-    "summary": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "96c0b2e9bea558cc",
-    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-07T12:56:26.000Z",
-    "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnerability, tracked as CVE-2026-125690, carr",
-    "cveIds": [
-      "CVE-2026-125690"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "7e60609c372dfc05",
-    "title": "US Power Giant NRG Reveals Customer Data Theft",
-    "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-07T12:49:10.000Z",
-    "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.\nThe post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "09617e01f3be70cd",
-    "title": "TeamViewer urges customers to patch max severity RCE chain",
-    "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-07T12:21:42.000Z",
-    "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "d3d95ed5dab4dd97",
-    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-    "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-07T12:00:38.000Z",
-    "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems.\nThe post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "ec95402e44e0fdfc",
-    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-07T11:39:40.000Z",
-    "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents,",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "615ac2f8fed830af",
-    "title": "NRG Energy discloses data breach exposing customer information",
-    "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-07T11:18:27.000Z",
-    "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "20a6c5ae21f5ffdb",
-    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-    "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-07T11:03:36.000Z",
-    "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.\nThe post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek.",
-    "cveIds": [
-      "CVE-2026-139934"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "ade8d39d12cc983f",
-    "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-    "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-07T10:49:47.000Z",
-    "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.\nThe post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "32fe12d25744d19e",
-    "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-    "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-07T09:35:00.000Z",
-    "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.\nThe post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on S",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "80850f42b87056b6",
-    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-07T09:34:17.000Z",
-    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-    "cveIds": [
-      "CVE-2026-139934"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "e7d777eff5f3fd49",
-    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-07T09:34:17.000Z",
-    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-    "cveIds": [
-      "CVE-2026-139934"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "db9c48056cd7ae76",
-    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-07T08:30:41.000Z",
-    "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "a4330164b88186ce",
-    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-07T08:28:10.000Z",
-    "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) target",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "bd7c44a80819f426",
-    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-    "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-07T07:48:45.000Z",
-    "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.\nThe post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "21cec637880ad0d7",
-    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-    "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-07T06:16:21.000Z",
-    "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email can run malicious JavaScript in the read",
-    "cveIds": [
-      "CVE-2026-145693"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "a8d91b3007eaadab",
-    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-    "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-07T05:42:14.000Z",
-    "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.\n\nThe vulnerability, tracked as CVE-2026-129817, carries a CVSS sco",
-    "cveIds": [
-      "CVE-2026-129817"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "31471b95732d5880",
-    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-    "link": "https://isc.sans.edu/diary/rss/33580",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-07T02:15:11.000Z",
-    "summary": "",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9823d486a5e72506",
-    "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-07T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'inté",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "79b9bad11bcffad6",
-    "title": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-07T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "73e82d114d54a579",
-    "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-07T00:00:00.000Z",
-    "summary": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "714b06f87557f571",
-    "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-07T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "def52dc26a1174f6",
-    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-    "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-06T21:27:55.000Z",
-    "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "5493a6ec489d63e3",
-    "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-    "link": "https://isc.sans.edu/diary/rss/33578",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-06T21:21:01.000Z",
-    "summary": "A new major Wireshark version was released: version 5.",
     "cveIds": [],
     "severity": "normal"
   }
