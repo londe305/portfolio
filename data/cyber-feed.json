@@ -1,5 +1,205 @@
 [
   {
+    "id": "3ac01d71b079942d",
+    "title": "The Future of OAuth Threats",
+    "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+    "source": "Palo Alto Unit 42",
+    "category": "vendor",
+    "pubDate": "2026-12-16T23:00:45.000Z",
+    "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent.\nThe post The Future of OAuth Threats appeared first on Unit 42.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "fe64bcefc279755e",
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-16T22:32:21.000Z",
+    "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "0254b078945f9157",
+    "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+    "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-16T22:23:17.000Z",
+    "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "0e570f4b2e8a199a",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-16T21:37:40.000Z",
+    "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "404e8f36cebfb045",
+    "title": "Warner plans AI focus as Senate Intel Committee chair",
+    "link": "https://therecord.media/warner-senate-intelligence-ai",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-16T21:00:00.000Z",
+    "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries l",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "ab60c85c03ff18a4",
+    "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+    "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-16T20:52:00.000Z",
+    "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "15568c30b1427a15",
+    "title": "Resy dining reservation service taken offline after security incident",
+    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-16T20:46:03.000Z",
+    "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "341b9d0a6d95b099",
+    "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+    "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-16T20:43:00.000Z",
+    "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "05223b703a89e957",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-16T20:42:34.000Z",
+    "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "548c8e1007f2fd37",
+    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-16T20:38:20.000Z",
+    "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "69f115acb15eaa53",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-16T19:26:51.000Z",
+    "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "b8d645fae3361806",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-16T19:04:36.000Z",
+    "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "d6014188e611e5ae",
+    "title": "States sue AI giants to halt development of new models",
+    "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-16T18:54:00.000Z",
+    "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives abou",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "85e7263061ac3e81",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-16T18:49:03.000Z",
+    "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as ",
+    "cveIds": [
+      "CVE-2026-131524"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "d48dfdfb3e97620c",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-16T18:15:05.000Z",
+    "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "d98356197d2bf37d",
+    "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+    "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-16T17:24:00.000Z",
+    "summary": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "9aeecdebea99c6ef",
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-16T17:00:55.000Z",
+    "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "6d181fbae6884077",
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-16T16:56:17.000Z",
+    "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\n\nThe acce",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "b11e4ef71bd8d2d6",
     "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
     "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
@@ -151,7 +351,7 @@
     "source": "The Hacker News",
     "category": "news",
     "pubDate": "2026-12-16T12:54:08.000Z",
-    "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis's build system tha",
+    "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reach",
     "cveIds": [],
     "severity": "normal"
   },
@@ -165,6 +365,20 @@
     "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details.\nThe post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.",
     "cveIds": [],
     "severity": "normal"
+  },
+  {
+    "id": "5699739de2726f27",
+    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "category": "advisory",
+    "pubDate": "2026-12-16T12:00:00.000Z",
+    "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability\nCVE-2022-26771 Apple Multiple",
+    "cveIds": [
+      "CVE-2022-0342",
+      "CVE-2022-26771"
+    ],
+    "severity": "cve"
   },
   {
     "id": "0c4016648d8053a9",
@@ -441,7 +655,7 @@
     "source": "Dark Reading",
     "category": "news",
     "pubDate": "2026-12-15T22:23:42.000Z",
-    "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+    "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
     "cveIds": [],
     "severity": "normal"
   },
@@ -3079,162 +3293,6 @@
     "category": "advisory",
     "pubDate": "2026-12-10T00:00:00.000Z",
     "summary": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "022dcbb719823460",
-    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-    "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-09T23:05:10.000Z",
-    "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "e21152bc5a031d80",
-    "title": "The Hidden Cost of Bias in Cybersecurity",
-    "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-09T23:00:00.000Z",
-    "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face.\nThe post The Hidden Cost of Bias in Cybersecurity appear",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "050ac2fef7a304d1",
-    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-09T22:52:05.000Z",
-    "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-    "cveIds": [
-      "CVE-2026-142748"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "adc3903af75a5c91",
-    "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-    "link": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-09T21:32:00.000Z",
-    "summary": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "06df7ce7ac790ff3",
-    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-09T21:14:07.000Z",
-    "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "c85185f570363ad8",
-    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-    "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-09T20:57:15.000Z",
-    "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "ec4d3306f132410f",
-    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-    "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-09T20:11:08.000Z",
-    "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "71c51444667fa767",
-    "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-    "link": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-09T19:51:56.000Z",
-    "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "f968ecd8c70f6289",
-    "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-    "link": "https://isc.sans.edu/diary/rss/33592",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-09T18:20:17.000Z",
-    "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "f3923ece83c85e9f",
-    "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-    "link": "https://isc.sans.edu/diary/rss/33594",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-09T18:12:08.000Z",
-    "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "bb5486b6849e3a9e",
-    "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
-    "link": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
-    "source": "Palo Alto Unit 42",
-    "category": "vendor",
-    "pubDate": "2026-12-09T17:40:58.000Z",
-    "summary": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window.\nThe post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "ccc788a835788dd5",
-    "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-    "link": "https://therecord.media/texas-bank-cyberattack-ransomware",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-09T17:30:00.000Z",
-    "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9bb4bb039a5deb8e",
-    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-09T17:28:54.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tracked by Check Point Research (CPR) unde",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "c80671ee59ea1f70",
-    "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-09T16:58:35.000Z",
-    "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
     "cveIds": [],
     "severity": "normal"
   }
