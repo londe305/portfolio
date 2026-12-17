@@ -1,5 +1,27 @@
 [
   {
+    "id": "a4ba195124906db2",
+    "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+    "link": "https://isc.sans.edu/diary/rss/33634",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-17T02:55:12.000Z",
+    "summary": "",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "25817a02b56c0938",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-17T01:34:34.000Z",
+    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "3ac01d71b079942d",
     "title": "The Future of OAuth Threats",
     "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
@@ -3191,109 +3213,5 @@
       "CVE-2026-131530"
     ],
     "severity": "critical"
-  },
-  {
-    "id": "151c951ed8f922ff",
-    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-    "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-    "source": "Cisco Talos",
-    "category": "vendor",
-    "pubDate": "2026-12-10T00:22:19.000Z",
-    "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.",
-    "cveIds": [
-      "CVE-2026-142748",
-      "CVE-2026-145705"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "ddf27f3ad18a6c22",
-    "title": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "95eecfe40165863b",
-    "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distanc",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "3adbbc3f4b2ccc35",
-    "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "46a9811f60fa0c13",
-    "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "364e2bc2e0fd0fd9",
-    "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "0314b7d97e8ae096",
-    "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur ",
-    "cveIds": [
-      "CVE-2026-131530"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "694d9c565f2c7957",
-    "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des donn",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "1e3ef7d3f114a2a4",
-    "title": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-10T00:00:00.000Z",
-    "summary": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des ",
-    "cveIds": [],
-    "severity": "normal"
   }
 ]
