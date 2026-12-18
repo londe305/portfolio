@@ -1,5 +1,60 @@
 [
   {
+    "id": "45b9ec9960f02c63",
+    "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-17T22:35:32.000Z",
+    "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "166f2de1005adfa4",
+    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+    "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-17T21:30:07.000Z",
+    "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "0c6ccb3ec7624d7b",
+    "title": "How Project Hyenas found a missing reference in ksmbd",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+    "source": "Microsoft Security Blog",
+    "category": "vendor",
+    "pubDate": "2026-12-17T21:07:16.000Z",
+    "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.\nThe post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "03ae1b5cd9473d93",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-17T20:19:23.000Z",
+    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "abc6c2fe5d52cfc4",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-17T19:48:21.000Z",
+    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, wen",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "06bbc34dee48f38c",
     "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
     "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
@@ -319,6 +374,20 @@
     "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service.\nThe following versions of Tenda Techn",
     "cveIds": [],
     "severity": "normal"
+  },
+  {
+    "id": "608a7b5f5d6998f3",
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "category": "advisory",
+    "pubDate": "2026-12-17T12:00:00.000Z",
+    "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability \nCVE-2026-15175",
+    "cveIds": [
+      "CVE-2026-133146",
+      "CVE-2026-15175"
+    ],
+    "severity": "cve"
   },
   {
     "id": "bb877131d17d087f",
@@ -1550,6 +1619,17 @@
     "severity": "normal"
   },
   {
+    "id": "66f9073e55af8d21",
+    "title": "Siemens WIBU CodeMeter Runtime",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+    "source": "CISA",
+    "category": "advisory",
+    "pubDate": "2026-12-15T12:00:00.000Z",
+    "summary": "View CSAF\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released n",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "964f2f499f7ec701",
     "title": "Mitsubishi Electric GX Works3",
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
@@ -1561,13 +1641,13 @@
     "severity": "normal"
   },
   {
-    "id": "ef181c3e039465a6",
-    "title": "CISA Malcolm",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+    "id": "993bf72a48714466",
+    "title": "Siemens Polarion",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
     "source": "CISA",
     "category": "advisory",
     "pubDate": "2026-12-15T12:00:00.000Z",
-    "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition.\nThe following versions of CISA Malcolm are affected:",
+    "summary": "View CSAF\nSummary\nPolarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recomme",
     "cveIds": [],
     "severity": "normal"
   },
@@ -1619,13 +1699,13 @@
     "severity": "critical"
   },
   {
-    "id": "66f9073e55af8d21",
-    "title": "Siemens WIBU CodeMeter Runtime",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+    "id": "ef181c3e039465a6",
+    "title": "CISA Malcolm",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
     "source": "CISA",
     "category": "advisory",
     "pubDate": "2026-12-15T12:00:00.000Z",
-    "summary": "View CSAF\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released n",
+    "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition.\nThe following versions of CISA Malcolm are affected:",
     "cveIds": [],
     "severity": "normal"
   },
@@ -1637,17 +1717,6 @@
     "category": "advisory",
     "pubDate": "2026-12-15T12:00:00.000Z",
     "summary": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control dev",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "993bf72a48714466",
-    "title": "Siemens Polarion",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-    "source": "CISA",
-    "category": "advisory",
-    "pubDate": "2026-12-15T12:00:00.000Z",
-    "summary": "View CSAF\nSummary\nPolarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recomme",
     "cveIds": [],
     "severity": "normal"
   },
@@ -3096,152 +3165,5 @@
       "CVE-2026-105519"
     ],
     "severity": "cve"
-  },
-  {
-    "id": "509bdddb693acd84",
-    "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-    "link": "https://isc.sans.edu/diary/rss/33602",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-11T00:04:25.000Z",
-    "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "fbbdcf5683613627",
-    "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
-    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
-    "source": "CERT-FR (avis)",
-    "category": "advisory",
-    "pubDate": "2026-12-11T00:00:00.000Z",
-    "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
-    "cveIds": [
-      "CVE-2026-105519"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "2a67482d8c89ecf2",
-    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-    "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-10T23:15:51.000Z",
-    "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "1b4ba6ffeb552c2b",
-    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-10T22:37:40.000Z",
-    "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "7206042e032f4b61",
-    "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-    "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-10T22:01:00.000Z",
-    "summary": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "0588752629edf584",
-    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-    "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-10T21:43:49.000Z",
-    "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "5e68968e1c4f5a10",
-    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-    "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-10T21:38:10.000Z",
-    "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "7d6af53ad999b478",
-    "title": "Who Knew DNA Could Secure Data Storage?",
-    "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-10T20:38:29.000Z",
-    "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "901aa98df3c5d5a8",
-    "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-    "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-    "source": "Microsoft Security Blog",
-    "category": "vendor",
-    "pubDate": "2026-12-10T20:37:18.000Z",
-    "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact.\nThe post From first alert to verified outcome: How to operationalize M",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "b63fc48dd6130d37",
-    "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-    "link": "https://isc.sans.edu/diary/rss/33600",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-10T20:25:34.000Z",
-    "summary": "",
-    "cveIds": [
-      "CVE-2026-142748"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "df5ee73f28a96a51",
-    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-10T20:18:19.000Z",
-    "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "a5106e5cf59764cc",
-    "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-    "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-10T19:39:59.000Z",
-    "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significa",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "ec1a682247b7542a",
-    "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-    "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-10T19:38:50.000Z",
-    "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
-    "cveIds": [],
-    "severity": "normal"
   }
 ]
