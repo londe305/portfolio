@@ -1,5 +1,165 @@
 [
   {
+    "id": "3a41d3cb0e15f7b3",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-18T09:16:32.000Z",
+    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "ad4e33f9e9d76f03",
+    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+    "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-18T09:12:30.000Z",
+    "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.\nThe post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek.",
+    "cveIds": [
+      "CVE-2026-151754"
+    ],
+    "severity": "cve"
+  },
+  {
+    "id": "8dd5a2defac949e1",
+    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+    "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-18T09:06:31.000Z",
+    "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.\nThe post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "73d77e45cf9bd7fb",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-18T08:56:08.000Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, ci",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d188e5713effe4b4",
+    "title": "1Password links November security breach to fake job interview",
+    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-18T08:13:51.000Z",
+    "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "1cd8a463c6b19422",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-18T06:04:58.000Z",
+    "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "2621a255233d0a9a",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-18T06:00:54.000Z",
+    "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e20f692d93d667d9",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-18T05:21:43.000Z",
+    "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), th",
+    "cveIds": [
+      "CVE-2026-138442"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "7ad7d1ad5b679869",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-18T05:21:26.000Z",
+    "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: ",
+    "cveIds": [
+      "CVE-2026-152654"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "559a1aa04ff3deee",
+    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-18T05:18:19.000Z",
+    "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the sys",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "acf205766f61cb3f",
+    "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+    "link": "https://isc.sans.edu/diary/rss/33640",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-18T03:05:10.000Z",
+    "summary": "",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "231abe09ebeb70a0",
+    "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+    "link": "https://isc.sans.edu/diary/rss/33636",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-18T01:04:20.000Z",
+    "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "8f64ba1416ff1ce7",
+    "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+    "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-18T00:00:00.000Z",
+    "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "bfad511bbafd7716",
+    "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+    "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-18T00:00:00.000Z",
+    "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "45b9ec9960f02c63",
     "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
     "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
@@ -3029,141 +3189,5 @@
     "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers.\nThe post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek.",
     "cveIds": [],
     "severity": "normal"
-  },
-  {
-    "id": "1108d4cb65c7c097",
-    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-11T09:19:37.000Z",
-    "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.\n\nThat's according to ",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "4682b140e99c03d8",
-    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-    "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-11T08:56:38.000Z",
-    "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties.\nThe post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "432a74b117e669b4",
-    "title": "Microsoft confirms Windows Hello issues after December updates",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-11T08:23:15.000Z",
-    "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "3ca338a17dbacf65",
-    "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-    "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-11T08:15:39.000Z",
-    "summary": "The information of White House personnel, federal judges and congressional staff was compromised.\nThe post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "a10399d12c891ef2",
-    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-    "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-11T08:13:21.000Z",
-    "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product itself, and one of its instructions sends",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "b8d2019336fb97bc",
-    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-    "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-11T07:19:57.000Z",
-    "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.\n\nSome functions",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "a51ebae2e51f3e13",
-    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-    "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-11T07:06:30.000Z",
-    "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\n\"As part of our commitment to continuously improving product security, Cloud Sof",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "f905860283a33988",
-    "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-11T07:04:46.000Z",
-    "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "7a2c7fe020c7b7e6",
-    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-    "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-11T06:35:13.000Z",
-    "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.\n\nThe kit, which the company calls WalletLink, runs ins",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9675ffafb6dabb79",
-    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-11T05:03:54.000Z",
-    "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote",
-    "cveIds": [
-      "CVE-2026-105519"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "08837c445b2152c6",
-    "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-    "link": "https://isc.sans.edu/diary/rss/33606",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-11T02:00:03.000Z",
-    "summary": "",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "4426a994c5ff4258",
-    "title": "Microsoft Releases Update to Address CVE-2026-105519",
-    "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
-    "source": "Cisco Talos",
-    "category": "vendor",
-    "pubDate": "2026-12-11T01:30:30.000Z",
-    "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.",
-    "cveIds": [
-      "CVE-2026-105519"
-    ],
-    "severity": "cve"
   }
 ]
