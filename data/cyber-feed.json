@@ -1,5 +1,27 @@
 [
   {
+    "id": "f2bf7c7ca86faf41",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-18T22:41:27.000Z",
+    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "7174ad189a4027eb",
+    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-18T21:36:22.000Z",
+    "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "96d4e41f6a10f0a7",
     "title": "FreshBooks takes accounting platform offline after security threat",
     "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
@@ -3104,17 +3126,6 @@
     "category": "news",
     "pubDate": "2026-12-12T09:44:28.000Z",
     "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBec",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "48aed1f145d62d90",
-    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-    "source": "Microsoft Security Blog",
-    "category": "vendor",
-    "pubDate": "2026-12-12T03:20:24.000Z",
-    "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive fram",
     "cveIds": [],
     "severity": "normal"
   }
