@@ -1,5 +1,16 @@
 [
   {
+    "id": "f595eb2636fcbbf5",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-19T15:26:32.000Z",
+    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositor",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "854a0a1dc090c895",
     "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
     "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
@@ -17,7 +28,7 @@
     "source": "BleepingComputer",
     "category": "news",
     "pubDate": "2026-12-19T15:17:34.000Z",
-    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
     "cveIds": [],
     "severity": "critical"
   },
@@ -3117,16 +3128,5 @@
     "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attribu",
     "cveIds": [],
     "severity": "normal"
-  },
-  {
-    "id": "d39a5d4bbfae4ef8",
-    "title": "EVE Online data breach exposes players' real-world identities",
-    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-12T17:50:56.000Z",
-    "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-    "cveIds": [],
-    "severity": "critical"
   }
 ]
