@@ -1,5 +1,38 @@
 [
   {
+    "id": "e31a255f46a91cf2",
+    "title": "Senate approves FISA renewal, sending it to Trump",
+    "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-20T16:43:00.000Z",
+    "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "9b26e0db57448aee",
+    "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+    "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-20T16:22:00.000Z",
+    "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "4c1e91f01a2ec832",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-20T15:26:44.000Z",
+    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "d79cdbe81e4a2a56",
     "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
     "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
@@ -141,6 +174,17 @@
     "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
     "cveIds": [],
     "severity": "critical"
+  },
+  {
+    "id": "d01a38becf658f0f",
+    "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+    "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-18T20:11:56.000Z",
+    "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating the post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+    "cveIds": [],
+    "severity": "normal"
   },
   {
     "id": "80944e86e4239b54",
@@ -3104,28 +3148,6 @@
     "category": "news",
     "pubDate": "2026-12-14T00:00:00.000Z",
     "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "ee9febba20f1564c",
-    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-    "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-13T15:26:13.000Z",
-    "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "32293f17b78a9578",
-    "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-    "link": "https://isc.sans.edu/diary/rss/33618",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-13T15:02:32.000Z",
-    "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and d",
     "cveIds": [],
     "severity": "normal"
   }
