@@ -1,5 +1,27 @@
 [
   {
+    "id": "922b219737d5c516",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-21T03:53:54.000Z",
+    "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-fac",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "f30dcf5586e9a9b3",
+    "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+    "link": "https://isc.sans.edu/diary/rss/33642",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-21T02:05:17.000Z",
+    "summary": "",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "e31a255f46a91cf2",
     "title": "Senate approves FISA renewal, sending it to Trump",
     "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
@@ -3126,28 +3148,6 @@
     "category": "advisory",
     "pubDate": "2026-12-14T06:30:32.000Z",
     "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "12d89a5bb6f319a7",
-    "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-    "link": "https://isc.sans.edu/diary/rss/33620",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-14T02:00:02.000Z",
-    "summary": "",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "a02c7138c441d42c",
-    "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
-    "link": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
     "cveIds": [],
     "severity": "normal"
   }
