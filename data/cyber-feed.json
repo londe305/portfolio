@@ -1,5 +1,84 @@
 [
   {
+    "id": "faf1780da4d82ad2",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-22T02:39:40.000Z",
+    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and co",
+    "cveIds": [
+      "CVE-2026-145459"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "abccb1d5f0ad87de",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-22T02:28:11.000Z",
+    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.\n\nThe campaign is b",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "42169fa881ffab7e",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-22T02:26:28.000Z",
+    "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have temporarily taken our platform offline ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "012d6d54ebf415e2",
+    "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+    "link": "https://isc.sans.edu/diary/rss/33646",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-22T02:00:02.000Z",
+    "summary": "",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "9643fec95523c772",
+    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+    "source": "Microsoft Security Blog",
+    "category": "vendor",
+    "pubDate": "2026-12-22T02:00:00.000Z",
+    "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.\nThe post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeare",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "c529b7d71ebbf889",
+    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "source": "Krebs on Security",
+    "category": "news",
+    "pubDate": "2026-12-21T23:05:56.000Z",
+    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gan",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "3b27e6fce4fea946",
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-21T23:00:16.000Z",
+    "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "4c7e808fe58bf65f",
     "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
     "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
@@ -34,7 +113,7 @@
   },
   {
     "id": "4280acacd89b4f79",
-    "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
     "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
     "source": "BleepingComputer",
     "category": "news",
@@ -3102,39 +3181,6 @@
     "category": "news",
     "pubDate": "2026-12-15T07:29:12.000Z",
     "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "0719894727bc6793",
-    "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-    "link": "https://isc.sans.edu/diary/rss/33624",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-15T02:00:03.000Z",
-    "summary": "",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "d982b6e35cee3bdd",
-    "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-    "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-    "source": "Palo Alto Unit 42",
-    "category": "vendor",
-    "pubDate": "2026-12-14T23:00:26.000Z",
-    "summary": "Unit 42 analyzes  a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data.\nThe post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "01529c92313317c7",
-    "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-14T22:32:08.000Z",
-    "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
     "cveIds": [],
     "severity": "critical"
   }
