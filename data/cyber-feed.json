@@ -1,5 +1,126 @@
 [
   {
+    "id": "51f151ad4a65d35d",
+    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-22T22:32:06.000Z",
+    "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "27073030255c6fe8",
+    "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-22T22:27:55.000Z",
+    "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "084bd074643d6dae",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-22T21:25:12.000Z",
+    "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "b872206fd0433ccc",
+    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+    "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-22T19:22:06.000Z",
+    "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "8f586e49341d874e",
+    "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+    "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-22T18:51:00.000Z",
+    "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifica",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "2011bb0ebc6def17",
+    "title": "German police investigate teen behind AI-built Prime Market drug platform",
+    "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-22T18:50:58.000Z",
+    "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "a93e102c773ad9a3",
+    "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+    "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-22T18:14:00.000Z",
+    "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "b0131a4859cc532a",
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-22T17:42:41.000Z",
+    "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organizat",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "3e9c6ee4d1003fd5",
+    "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+    "link": "https://therecord.media/uk-labor-party-data-breach",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-22T17:39:00.000Z",
+    "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "4e3d83064b283916",
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-22T17:31:20.000Z",
+    "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) e",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d64fa61346b3619e",
+    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+    "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-22T16:33:51.000Z",
+    "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.\nThe post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "b40b894716086405",
     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
     "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
@@ -163,6 +284,20 @@
     "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research u",
     "cveIds": [],
     "severity": "normal"
+  },
+  {
+    "id": "cf9436cdbd7c1766",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "category": "advisory",
+    "pubDate": "2026-12-22T12:00:00.000Z",
+    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability\nCVE-2026-145459 Apple iOS and iPad",
+    "cveIds": [
+      "CVE-2026-138442",
+      "CVE-2026-145459"
+    ],
+    "severity": "cve"
   },
   {
     "id": "cfa918e76a2e362c",
@@ -346,12 +481,12 @@
   },
   {
     "id": "cf3c713a18ac3a2c",
-    "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+    "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
     "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
     "source": "Dark Reading",
     "category": "news",
     "pubDate": "2026-12-21T23:18:38.000Z",
-    "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+    "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
     "cveIds": [],
     "severity": "normal"
   },
@@ -1936,17 +2071,6 @@
     "severity": "normal"
   },
   {
-    "id": "0f2ed5b9666dd614",
-    "title": "Netis Systems MW5360",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-    "source": "CISA",
-    "category": "advisory",
-    "pubDate": "2026-12-17T12:00:00.000Z",
-    "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis S",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
     "id": "0b45e1f95ce7d1d2",
     "title": "LPD-MAX LPD-503",
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
@@ -1965,6 +2089,17 @@
     "category": "advisory",
     "pubDate": "2026-12-17T12:00:00.000Z",
     "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\nImaris Viewer <=11.01 ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "0f2ed5b9666dd614",
+    "title": "Netis Systems MW5360",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+    "source": "CISA",
+    "category": "advisory",
+    "pubDate": "2026-12-17T12:00:00.000Z",
+    "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis S",
     "cveIds": [],
     "severity": "normal"
   },
@@ -2818,127 +2953,6 @@
     "category": "advisory",
     "pubDate": "2026-12-16T00:11:40.000Z",
     "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "8909b3729689f07f",
-    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-    "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-15T22:27:20.000Z",
-    "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "fd16184607fc9ab2",
-    "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-    "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-15T22:23:42.000Z",
-    "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "0197306210e4a9fc",
-    "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-    "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-15T22:06:45.000Z",
-    "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "3f511570b6721948",
-    "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-    "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-15T21:06:58.000Z",
-    "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "6ffc6b38cf172c4b",
-    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-15T20:53:52.000Z",
-    "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "44d51d4265d82579",
-    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-15T20:00:03.000Z",
-    "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "3c273fc18a9a8126",
-    "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-    "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-15T19:31:00.000Z",
-    "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "84dc40921549302a",
-    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-    "source": "Microsoft Security Blog",
-    "category": "vendor",
-    "pubDate": "2026-12-15T19:15:00.000Z",
-    "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.\nThe post Microsoft nam",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "5707298eb35a862e",
-    "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-    "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-15T18:26:00.000Z",
-    "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "49454a89d2f7939f",
-    "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-15T17:46:26.000Z",
-    "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "7a0e6cce6bf176a6",
-    "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-    "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-15T17:26:33.000Z",
-    "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.\nThe post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek.",
     "cveIds": [],
     "severity": "normal"
   }
