@@ -1,5 +1,170 @@
 [
   {
+    "id": "32a326985973d245",
+    "title": "Australian agencies pause online services over holidays to thwart hackers",
+    "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-23T20:19:22.000Z",
+    "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "0754c253199f9fae",
+    "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+    "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-23T20:00:00.000Z",
+    "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "c14f20ea4642d6a0",
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-23T18:33:14.000Z",
+    "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "eddce57f8f85b865",
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-23T17:40:49.000Z",
+    "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "e6213f203961e8da",
+    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+    "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-23T17:05:31.000Z",
+    "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "8c199f247f37ffec",
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T16:50:51.000Z",
+    "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a single corrupted agent, a single or small",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e893e1ee6018eb1c",
+    "title": "Fidelity becomes latest UK investment platform to report data breach",
+    "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-23T16:30:00.000Z",
+    "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "280c9be8135b12c9",
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T16:09:00.000Z",
+    "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CV",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "def381b684154088",
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T15:43:25.000Z",
+    "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\n",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "f53af1ab990dfbd1",
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T15:29:06.000Z",
+    "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace l",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "924d711ef7d7810e",
+    "title": "Suspected scam compound boss extradited to US from Japan",
+    "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-23T15:20:00.000Z",
+    "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "df3144809d9f3b8d",
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-23T15:00:10.000Z",
+    "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "8601db45fcdacc66",
+    "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+    "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-23T14:33:00.000Z",
+    "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "b818d4dd1419e292",
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-23T13:54:39.000Z",
+    "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "3d71f1d33809b449",
+    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+    "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-23T13:49:52.000Z",
+    "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.\nThe post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWee",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "09d44830e4662a34",
     "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
     "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
@@ -31,6 +196,20 @@
     "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials",
     "cveIds": [],
     "severity": "critical"
+  },
+  {
+    "id": "f4d5056330572427",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "category": "advisory",
+    "pubDate": "2026-12-23T12:00:00.000Z",
+    "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. \nCVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability \nCVE-2026-144980 Six Apart Mo",
+    "cveIds": [
+      "CVE-2026-125615",
+      "CVE-2026-144980"
+    ],
+    "severity": "cve"
   },
   {
     "id": "9b0c765aee62dbf3",
@@ -242,6 +421,17 @@
     "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
     "cveIds": [],
     "severity": "critical"
+  },
+  {
+    "id": "ffa48b80d66d9f9a",
+    "title": "Identity Security 2027: Four Predictions and Recommendations",
+    "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-22T21:30:16.000Z",
+    "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+    "cveIds": [],
+    "severity": "normal"
   },
   {
     "id": "084bd074643d6dae",
@@ -2304,17 +2494,6 @@
     "severity": "normal"
   },
   {
-    "id": "cbc26c00e41a1c54",
-    "title": "Oxford Instruments Imaris Viewer",
-    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-    "source": "CISA",
-    "category": "advisory",
-    "pubDate": "2026-12-17T12:00:00.000Z",
-    "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\nImaris Viewer <=11.01 ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
     "id": "0f2ed5b9666dd614",
     "title": "Netis Systems MW5360",
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
@@ -2322,6 +2501,17 @@
     "category": "advisory",
     "pubDate": "2026-12-17T12:00:00.000Z",
     "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis S",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "cbc26c00e41a1c54",
+    "title": "Oxford Instruments Imaris Viewer",
+    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+    "source": "CISA",
+    "category": "advisory",
+    "pubDate": "2026-12-17T12:00:00.000Z",
+    "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\nImaris Viewer <=11.01 ",
     "cveIds": [],
     "severity": "normal"
   },
@@ -2649,207 +2839,5 @@
     "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
     "cveIds": [],
     "severity": "normal"
-  },
-  {
-    "id": "69f115acb15eaa53",
-    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-    "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T19:26:51.000Z",
-    "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "b8d645fae3361806",
-    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T19:04:36.000Z",
-    "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "d6014188e611e5ae",
-    "title": "States sue AI giants to halt development of new models",
-    "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-16T18:54:00.000Z",
-    "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives abou",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "85e7263061ac3e81",
-    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T18:49:03.000Z",
-    "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as ",
-    "cveIds": [
-      "CVE-2026-131524"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "d48dfdfb3e97620c",
-    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-    "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T18:15:05.000Z",
-    "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "d98356197d2bf37d",
-    "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-    "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-16T17:24:00.000Z",
-    "summary": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9aeecdebea99c6ef",
-    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T17:00:55.000Z",
-    "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "6d181fbae6884077",
-    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T16:56:17.000Z",
-    "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\n\nThe acce",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "b11e4ef71bd8d2d6",
-    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-    "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T16:46:07.000Z",
-    "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "e4df2e47d58da60e",
-    "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-16T15:48:55.000Z",
-    "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "e5dc704f4f3c51af",
-    "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-    "link": "https://isc.sans.edu/diary/rss/33632",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-16T15:38:20.000Z",
-    "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished read",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "bded8154ecec102d",
-    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T15:28:51.000Z",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary co",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "e6870311d610386d",
-    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T15:16:11.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "d258602b7feeb718",
-    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T15:00:10.000Z",
-    "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container har",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "f8741f9382425553",
-    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-    "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-16T14:46:24.000Z",
-    "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "077d449a00e8b2bd",
-    "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-    "link": "https://therecord.media/czech-republic-cyberattack-babis",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-16T14:45:00.000Z",
-    "summary": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "c267cac1c7987e90",
-    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-    "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-16T14:22:28.000Z",
-    "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.\nThe post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek.",
-    "cveIds": [
-      "CVE-2026-142383"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "358afb00df00b022",
-    "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-    "link": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-16T13:30:00.000Z",
-    "summary": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results a",
-    "cveIds": [],
-    "severity": "critical"
   }
 ]
