@@ -1,5 +1,181 @@
 [
   {
+    "id": "09d44830e4662a34",
+    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T12:56:04.000Z",
+    "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signe",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "56c3806de4bc408e",
+    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T12:16:48.000Z",
+    "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memor",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "f8548b41fbc0b125",
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T12:09:21.000Z",
+    "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "9b0c765aee62dbf3",
+    "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+    "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-23T11:49:58.000Z",
+    "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.\nThe post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "08dce0da6b43158e",
+    "title": "Why Helpdesk Verification Has to Work Both Ways",
+    "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T11:43:04.000Z",
+    "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist a",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "519f96845a143a8e",
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T11:41:17.000Z",
+    "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "6a2f2ad436db6b45",
+    "title": "Financial services giant Voya discloses data breach affecting advisors",
+    "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-23T10:40:05.000Z",
+    "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "a6a7ee3ff325e2cd",
+    "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+    "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T10:00:46.000Z",
+    "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hire",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d4b7e7c996affb42",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-23T09:34:17.000Z",
+    "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "38749b4077a4542e",
+    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+    "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-23T09:22:29.000Z",
+    "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.\nThe post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "00e330a8dc9f0b0e",
+    "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+    "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-23T09:15:10.000Z",
+    "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.\nThe post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "3645aa37409d9f14",
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+    "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-23T08:30:49.000Z",
+    "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "148d684ced81d1e9",
+    "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+    "link": "https://isc.sans.edu/diary/rss/33650",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-23T08:24:03.000Z",
+    "summary": "Wireshark has a new feature: process metadata capture.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e5428efaa32ff5ab",
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T08:21:46.000Z",
+    "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.\n\nThe upgrade pairs the existing encryption with newer methods designe",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d99de70972303389",
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T08:06:55.000Z",
+    "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.\n\nThat means replacing",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "8e0376cbfef9a8d0",
+    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+    "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-23T06:47:22.000Z",
+    "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.\nThe post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "9a35b8d8d09e3bea",
     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
@@ -217,7 +393,7 @@
     "source": "The Hacker News",
     "category": "news",
     "pubDate": "2026-12-22T14:53:38.000Z",
-    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. \n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and",
+    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. \n\nAccording to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep",
     "cveIds": [],
     "severity": "normal"
   },
@@ -2673,288 +2849,6 @@
     "category": "news",
     "pubDate": "2026-12-16T13:30:00.000Z",
     "summary": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results a",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "49379f800c979e13",
-    "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-    "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-16T13:05:45.000Z",
-    "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.\nThe post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "795c2344da1972c6",
-    "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-    "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T13:01:09.000Z",
-    "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "99032686521e8b12",
-    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-    "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-16T13:00:23.000Z",
-    "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.\nThe post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "d0b6930b6246aa5a",
-    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T12:54:08.000Z",
-    "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reach",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "24a5919027842596",
-    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-    "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-16T12:30:20.000Z",
-    "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details.\nThe post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "5699739de2726f27",
-    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-    "source": "CISA",
-    "category": "advisory",
-    "pubDate": "2026-12-16T12:00:00.000Z",
-    "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability\nCVE-2022-26771 Apple Multiple",
-    "cveIds": [
-      "CVE-2022-0342",
-      "CVE-2022-26771"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "0c4016648d8053a9",
-    "title": "Rebuild the planet",
-    "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T11:46:04.000Z",
-    "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEvery single person and company I’ve talke",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "022f09b65baf030b",
-    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-    "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-16T11:31:30.000Z",
-    "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.\nThe post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on Sec",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "bcce8936e7bfc936",
-    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T11:24:34.000Z",
-    "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "dfdd22e584bcb5c4",
-    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-    "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-16T11:18:31.000Z",
-    "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems.\nThe post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
-    "cveIds": [
-      "CVE-2026-120017"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "55f7efff60576107",
-    "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-    "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-16T11:08:31.000Z",
-    "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. \nThe post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "f52831b73035f5d5",
-    "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
-    "link": "https://therecord.media/nemesiis-autohunt",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-16T11:02:00.000Z",
-    "summary": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "25eedb6c57e1f916",
-    "title": "Bridging PR and cyber research with Blake Thompson Heuer",
-    "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
-    "source": "Cisco Talos",
-    "category": "vendor",
-    "pubDate": "2026-12-16T11:00:00.000Z",
-    "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "caa85775738d75e6",
-    "title": "Microsoft fixes Windows Hello issues caused by December updates",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T10:54:04.000Z",
-    "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "3749dfefdf536ce4",
-    "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-    "link": "https://therecord.media/trend-micro-nemesiis-breach",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-16T10:32:00.000Z",
-    "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "33b1db43646da4ac",
-    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T10:24:02.000Z",
-    "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which rel",
-    "cveIds": [
-      "CVE-2026-120017"
-    ],
-    "severity": "cve"
-  },
-  {
-    "id": "a8fd15d0d40951bc",
-    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T09:34:00.000Z",
-    "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "5f79b1219512982b",
-    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-    "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-16T09:30:43.000Z",
-    "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.\nThe post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "cebddd228adceee1",
-    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T08:29:14.000Z",
-    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "f48f74f09b9e82d1",
-    "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-    "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-16T08:18:44.000Z",
-    "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure.\nThe post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "1a7483ef2441f018",
-    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T07:19:18.000Z",
-    "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "c8ae27052736d6ae",
-    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T07:14:09.000Z",
-    "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9afa20649552b320",
-    "title": "Hackers target Israeli company with military ties in destructive cyberattack",
-    "link": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "14465fb702c69ef8",
-    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-    "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T06:26:32.000Z",
-    "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.\n\nOracle fixed the flaw yesterday in its monthly security update, ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "7241a00f6fb491b0",
-    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-16T05:46:48.000Z",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active ",
     "cveIds": [],
     "severity": "critical"
   }
