@@ -1,5 +1,95 @@
 [
   {
+    "id": "880d98c082a89ff7",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-24T09:49:51.000Z",
+    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "5d6d007f96a13f71",
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-24T09:24:19.000Z",
+    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involv",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d888781c5acce011",
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-24T09:24:16.000Z",
+    "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are listed below -\n\n\n  CVE-2026-107101 (CVSS sco",
+    "cveIds": [
+      "CVE-2026-107101"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "96e5a290c4bb9bda",
+    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+    "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-24T08:59:53.000Z",
+    "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform.\nThe post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "380b317eaf5559ca",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-24T06:32:03.000Z",
+    "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a session signed with th",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "ff47f520d740a750",
+    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+    "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-24T06:29:15.000Z",
+    "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.\nThe post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWe",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "c3b19866b4e38964",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-24T05:48:28.000Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of acti",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "f9723d4f526d4075",
+    "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+    "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-24T00:00:00.000Z",
+    "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. governm",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "3b653e803c63686d",
     "title": "2026 Wrapped: Unit 42 Insights Edition",
     "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
@@ -753,17 +843,6 @@
     "severity": "normal"
   },
   {
-    "id": "1d74cd32766aafa2",
-    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-    "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-22T12:00:00.000Z",
-    "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research u",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
     "id": "cf9436cdbd7c1766",
     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
     "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -776,6 +855,17 @@
       "CVE-2026-145459"
     ],
     "severity": "cve"
+  },
+  {
+    "id": "1d74cd32766aafa2",
+    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-22T12:00:00.000Z",
+    "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research u",
+    "cveIds": [],
+    "severity": "normal"
   },
   {
     "id": "cfa918e76a2e362c",
@@ -2650,139 +2740,5 @@
       "CVE-2026-131524"
     ],
     "severity": "cve"
-  },
-  {
-    "id": "94b0f5e33b2f4b61",
-    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-    "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-17T10:00:00.000Z",
-    "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9d9cf3cfc7c30464",
-    "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
-    "link": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-17T10:00:00.000Z",
-    "summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "7852360d63cf3c33",
-    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-    "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-17T08:47:35.000Z",
-    "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. U",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "7829509fb294d566",
-    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-17T08:36:28.000Z",
-    "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances filter an organization'",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "f999c1ba40bf221c",
-    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-17T08:30:11.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consult",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "13cb8a387c28fb83",
-    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-17T08:01:26.000Z",
-    "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to inclu",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "d8320cc8fccaf298",
-    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-    "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-17T07:14:15.000Z",
-    "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "abbda4a40d39b147",
-    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-17T06:00:00.000Z",
-    "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "e46542bc369e9b53",
-    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-    "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-17T05:31:30.000Z",
-    "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.\nThe post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "bd106659f970e724",
-    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-17T05:16:22.000Z",
-    "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of For",
-    "cveIds": [
-      "CVE-2026-142383"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "a4ba195124906db2",
-    "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-    "link": "https://isc.sans.edu/diary/rss/33634",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-17T02:55:12.000Z",
-    "summary": "",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "25817a02b56c0938",
-    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-17T01:34:34.000Z",
-    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-    "cveIds": [],
-    "severity": "critical"
   }
 ]
