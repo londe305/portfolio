@@ -1,5 +1,49 @@
 [
   {
+    "id": "3b653e803c63686d",
+    "title": "2026 Wrapped: Unit 42 Insights Edition",
+    "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+    "source": "Palo Alto Unit 42",
+    "category": "vendor",
+    "pubDate": "2026-12-23T23:00:36.000Z",
+    "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. \nThe post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "a6dd26e2925d3123",
+    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "source": "Microsoft Security Blog",
+    "category": "vendor",
+    "pubDate": "2026-12-23T22:22:29.000Z",
+    "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.\nThe post Behind the prompts: What agentic attackers",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "bbafc4e6bd923696",
+    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+    "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-23T21:25:00.000Z",
+    "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "213f4ab6d70fa2ca",
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-23T20:56:29.000Z",
+    "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "32a326985973d245",
     "title": "Australian agencies pause online services over holidays to thwart hackers",
     "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
@@ -7,6 +51,17 @@
     "category": "news",
     "pubDate": "2026-12-23T20:19:22.000Z",
     "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "5e71ec480592766d",
+    "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-23T20:00:16.000Z",
+    "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
     "cveIds": [],
     "severity": "normal"
   },
@@ -20,6 +75,17 @@
     "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
     "cveIds": [],
     "severity": "critical"
+  },
+  {
+    "id": "81ab2af2103da570",
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-23T19:36:16.000Z",
+    "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.\n\nIn total, OSS Sca",
+    "cveIds": [],
+    "severity": "normal"
   },
   {
     "id": "c14f20ea4642d6a0",
@@ -2718,126 +2784,5 @@
     "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
     "cveIds": [],
     "severity": "critical"
-  },
-  {
-    "id": "36f091734c97c5b4",
-    "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-    "link": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "summary": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "3ac01d71b079942d",
-    "title": "The Future of OAuth Threats",
-    "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
-    "source": "Palo Alto Unit 42",
-    "category": "vendor",
-    "pubDate": "2026-12-16T23:00:45.000Z",
-    "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent.\nThe post The Future of OAuth Threats appeared first on Unit 42.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "fe64bcefc279755e",
-    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-    "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T22:32:21.000Z",
-    "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "0254b078945f9157",
-    "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-    "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-16T22:23:17.000Z",
-    "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "0e570f4b2e8a199a",
-    "title": "Hostelworld data breach exposes guest bookings, contact details",
-    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T21:37:40.000Z",
-    "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "404e8f36cebfb045",
-    "title": "Warner plans AI focus as Senate Intel Committee chair",
-    "link": "https://therecord.media/warner-senate-intelligence-ai",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-16T21:00:00.000Z",
-    "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries l",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "ab60c85c03ff18a4",
-    "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-    "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-16T20:52:00.000Z",
-    "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "15568c30b1427a15",
-    "title": "Resy dining reservation service taken offline after security incident",
-    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T20:46:03.000Z",
-    "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "341b9d0a6d95b099",
-    "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-    "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-16T20:43:00.000Z",
-    "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "05223b703a89e957",
-    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-16T20:42:34.000Z",
-    "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "548c8e1007f2fd37",
-    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-16T20:38:20.000Z",
-    "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-    "cveIds": [],
-    "severity": "normal"
   }
 ]
