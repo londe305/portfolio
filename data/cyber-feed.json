@@ -1,14 +1,25 @@
 [
   {
+    "id": "ffab61f442dd4d1c",
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-24T20:35:45.000Z",
+    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "c56c5ab286a00876",
-    "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
     "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "source": "The Hacker News",
     "category": "news",
     "pubDate": "2026-12-24T16:02:30.000Z",
-    "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.\n\nThe software company said it has been made aware of \"co",
+    "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-",
     "cveIds": [],
-    "severity": "normal"
+    "severity": "critical"
   },
   {
     "id": "ebb75d44fa760a2f",
@@ -2335,148 +2346,5 @@
     "summary": "",
     "cveIds": [],
     "severity": "normal"
-  },
-  {
-    "id": "231abe09ebeb70a0",
-    "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-    "link": "https://isc.sans.edu/diary/rss/33636",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-18T01:04:20.000Z",
-    "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "bfad511bbafd7716",
-    "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-    "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "3818f5121552a717",
-    "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-17T22:55:02.000Z",
-    "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "45b9ec9960f02c63",
-    "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-17T22:35:32.000Z",
-    "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "166f2de1005adfa4",
-    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-    "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-17T21:30:07.000Z",
-    "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "0c6ccb3ec7624d7b",
-    "title": "How Project Hyenas found a missing reference in ksmbd",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
-    "source": "Microsoft Security Blog",
-    "category": "vendor",
-    "pubDate": "2026-12-17T21:07:16.000Z",
-    "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.\nThe post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "03ae1b5cd9473d93",
-    "title": "Booking.com warns of third-party breach exposing ID verification data",
-    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-17T20:19:23.000Z",
-    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "abc6c2fe5d52cfc4",
-    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-17T19:48:21.000Z",
-    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, wen",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "06bbc34dee48f38c",
-    "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-    "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-17T19:33:00.000Z",
-    "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "2dd4c3192c332eab",
-    "title": "Redis suffers security breach exposing customer database backups",
-    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-17T19:24:00.000Z",
-    "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "f743e2a9e982c985",
-    "title": "Pour one out for our incident response friends",
-    "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-    "source": "Cisco Talos",
-    "category": "vendor",
-    "pubDate": "2026-12-17T19:00:00.000Z",
-    "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "dc804eb1f524e344",
-    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-17T18:55:47.000Z",
-    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the te",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "1f016bd4d8b27df1",
-    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-    "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-17T18:35:51.000Z",
-    "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.\nThe post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
   }
 ]
