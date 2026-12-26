@@ -1,5 +1,16 @@
 [
   {
+    "id": "c160a64b505c7ac1",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-25T22:10:54.000Z",
+    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Opera",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "e24ba72ff7ed0afa",
     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
     "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -1957,83 +1968,6 @@
     "category": "news",
     "pubDate": "2026-12-19T06:49:06.000Z",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilit",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "f2bf7c7ca86faf41",
-    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-18T22:41:27.000Z",
-    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "7174ad189a4027eb",
-    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-18T21:36:22.000Z",
-    "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "96d4e41f6a10f0a7",
-    "title": "FreshBooks takes accounting platform offline after security threat",
-    "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-18T21:11:31.000Z",
-    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "8e65929329f3caa9",
-    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-    "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-18T20:12:09.000Z",
-    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "d01a38becf658f0f",
-    "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-    "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-18T20:11:56.000Z",
-    "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "80944e86e4239b54",
-    "title": "Side-channel attack could leak 1Password vault data to any site",
-    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-18T19:54:51.000Z",
-    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "60eaf6ccf8c83ea7",
-    "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-    "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-18T18:38:26.000Z",
-    "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
     "cveIds": [],
     "severity": "normal"
   }
