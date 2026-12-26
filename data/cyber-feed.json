@@ -1,5 +1,38 @@
 [
   {
+    "id": "ada30f1d438aafba",
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-26T16:49:38.000Z",
+    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "17a9de14ad22c338",
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-26T15:32:34.000Z",
+    "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "a4d4eb3922960949",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-26T14:31:40.000Z",
+    "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "b9394972bca77a48",
     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
     "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -1902,61 +1935,6 @@
     "category": "news",
     "pubDate": "2026-12-20T11:00:00.000Z",
     "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.\nThe post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "f595eb2636fcbbf5",
-    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-19T15:26:32.000Z",
-    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositor",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "854a0a1dc090c895",
-    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-    "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-19T15:26:32.000Z",
-    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositor",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "dd53c142f6d7bf42",
-    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-19T15:17:34.000Z",
-    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "bfbb9f36e58091c0",
-    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-    "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-19T12:58:06.000Z",
-    "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.\nThe post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "c4a250f127c45188",
-    "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-    "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-19T12:24:27.000Z",
-    "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.\nThe post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.",
     "cveIds": [],
     "severity": "normal"
   }
