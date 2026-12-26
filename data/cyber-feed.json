@@ -1,5 +1,27 @@
 [
   {
+    "id": "b9394972bca77a48",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-26T08:47:44.000Z",
+    "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on De",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "90da9cebf1c7fbfa",
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-26T06:46:11.000Z",
+    "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "c160a64b505c7ac1",
     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
@@ -1935,39 +1957,6 @@
     "category": "news",
     "pubDate": "2026-12-19T12:24:27.000Z",
     "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.\nThe post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "a325a7c33da245ba",
-    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-19T07:23:54.000Z",
-    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "2bccd793874989e3",
-    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-19T06:57:04.000Z",
-    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experienc",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "fb7a1aeafc6003be",
-    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-19T06:49:06.000Z",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilit",
     "cveIds": [],
     "severity": "normal"
   }
