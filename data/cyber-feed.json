@@ -1,5 +1,115 @@
 [
   {
+    "id": "d95980e376c1c740",
+    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-28T09:57:23.000Z",
+    "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email.\nThe post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "c15e472621d7673b",
+    "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+    "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-28T09:04:53.000Z",
+    "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.\nThe post Blackboard Breach Triggers Global Learning Platform Outage appeared first on Security",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "61e4b3dd6f8e3389",
+    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+    "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-28T07:50:08.000Z",
+    "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.\nThe post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on Security",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "e8b4068bee216088",
+    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+    "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-28T07:27:09.000Z",
+    "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28.\nThe post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "ebbd21dbb85f03d7",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-28T05:46:55.000Z",
+    "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the re",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "92107bb764cffad2",
+    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-28T05:41:08.000Z",
+    "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.\nThe post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "b8ecf05da1d9f2e9",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-28T04:34:56.000Z",
+    "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "28c1c0e3862a227a",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-28T04:16:20.000Z",
+    "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were alre",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "e0e651f89c24770b",
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-28T03:49:24.000Z",
+    "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed hi",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "1535b36aa7acfbbb",
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-28T03:04:29.000Z",
+    "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "7159ae83f9f0dffc",
     "title": "Vodafone data breach exposes banking details of some UK customers",
     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -1847,83 +1957,6 @@
     "category": "news",
     "pubDate": "2026-12-21T11:05:15.000Z",
     "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "4ce86ff394664e6b",
-    "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-    "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-21T10:40:10.000Z",
-    "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch.\nThe post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "87a8c49ee22c5219",
-    "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-    "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-21T09:50:31.000Z",
-    "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.\nThe post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "1834648a13ab4590",
-    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-    "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-21T08:37:18.000Z",
-    "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China.\nThe post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on Sec",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "6943de7bd0b9cf12",
-    "title": "Konami Data Breach May Affect 2.2 Million Records",
-    "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-    "source": "SecurityWeek",
-    "category": "news",
-    "pubDate": "2026-12-21T08:26:35.000Z",
-    "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.\nThe post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "f22b26f961876ba7",
-    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-21T07:27:23.000Z",
-    "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (De",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "922b219737d5c516",
-    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-21T03:53:54.000Z",
-    "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-fac",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "f30dcf5586e9a9b3",
-    "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-    "link": "https://isc.sans.edu/diary/rss/33642",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-21T02:05:17.000Z",
-    "summary": "",
     "cveIds": [],
     "severity": "normal"
   }
