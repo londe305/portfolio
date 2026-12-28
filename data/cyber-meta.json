@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-28T11:04:50.310Z",
-  "totalItems": 177,
+  "lastRun": "2026-12-28T22:15:01.103Z",
+  "totalItems": 164,
   "sources": [
     {
       "name": "The Hacker News",
@@ -70,9 +70,9 @@
     },
     {
       "name": "SANS ISC",
-      "ok": false,
-      "itemCount": 0,
-      "error": "Invalid character entity\nLine: 16\nColumn: 50\nChar: ;"
+      "ok": true,
+      "itemCount": 10,
+      "error": null
     },
     {
       "name": "The Record",
