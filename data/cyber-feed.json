@@ -1,5 +1,93 @@
 [
   {
+    "id": "e81137fbc70d5432",
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-29T04:18:04.000Z",
+    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterd",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "c9f91b395dcc71a1",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-29T04:07:44.000Z",
+    "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday still carries that signature, a check by ",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "94b0dd7a8d64aabe",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-29T03:48:40.000Z",
+    "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affected some customers, but the advice is for",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "fe77d07c53a15e49",
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-29T03:36:54.000Z",
+    "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.\n\nThe updates, versions 26.0.8 and 25.0.",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "fc5254121ab16ff2",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-29T03:18:00.000Z",
+    "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacki",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "b6e5344697363d7b",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-29T03:17:05.000Z",
+    "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.\n\nThe la",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "02f577df0603354d",
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-29T03:01:25.000Z",
+    "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\n\nThe bug lets anyone read files i",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d98d15f21a0a9bb8",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-28T22:51:08.000Z",
+    "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "4d67993bdc1e92e4",
     "title": "Blackboard confirms security breach behind global LMS outage",
     "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
@@ -172,6 +260,17 @@
     "category": "news",
     "pubDate": "2026-12-28T14:39:18.000Z",
     "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "21c9f39503bedfb8",
+    "title": "A Tour of Hacktivism in the United States",
+    "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-28T14:30:00.000Z",
+    "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
     "cveIds": [],
     "severity": "normal"
   },
@@ -1718,106 +1817,5 @@
     "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP a",
     "cveIds": [],
     "severity": "critical"
-  },
-  {
-    "id": "faf1780da4d82ad2",
-    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-22T02:39:40.000Z",
-    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and co",
-    "cveIds": [
-      "CVE-2026-145459"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "abccb1d5f0ad87de",
-    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-    "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-22T02:28:11.000Z",
-    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.\n\nThe campaign is b",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "42169fa881ffab7e",
-    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-    "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-22T02:26:28.000Z",
-    "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have temporarily taken our platform offline ",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "012d6d54ebf415e2",
-    "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-    "link": "https://isc.sans.edu/diary/rss/33646",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-22T02:00:02.000Z",
-    "summary": "",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "9643fec95523c772",
-    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
-    "source": "Microsoft Security Blog",
-    "category": "vendor",
-    "pubDate": "2026-12-22T02:00:00.000Z",
-    "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.\nThe post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeare",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "cf3c713a18ac3a2c",
-    "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-    "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-21T23:18:38.000Z",
-    "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "c529b7d71ebbf889",
-    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-    "source": "Krebs on Security",
-    "category": "news",
-    "pubDate": "2026-12-21T23:05:56.000Z",
-    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gan",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "3b27e6fce4fea946",
-    "title": "Yazio data breach exposes personal data of 26.5 million users",
-    "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-21T23:00:16.000Z",
-    "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "4c7e808fe58bf65f",
-    "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
-    "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
-    "source": "Palo Alto Unit 42",
-    "category": "vendor",
-    "pubDate": "2026-12-21T22:15:05.000Z",
-    "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.\nThe post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Framew",
-    "cveIds": [],
-    "severity": "normal"
   }
 ]
