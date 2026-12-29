@@ -1,5 +1,84 @@
 [
   {
+    "id": "46ddb5d571c310ca",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "source": "Krebs on Security",
+    "category": "news",
+    "pubDate": "2026-12-29T23:17:21.000Z",
+    "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "0a99f45f0242cd2b",
+    "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+    "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-29T21:19:00.000Z",
+    "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d93ab8ba10c8b081",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-29T20:36:45.000Z",
+    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "748fd4c2486bd800",
+    "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+    "link": "https://therecord.media/playstation-privacy-policy-ai",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-29T19:45:00.000Z",
+    "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "26f6f61eeabcf99f",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-29T19:17:32.000Z",
+    "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+    "cveIds": [
+      "CVE-2026-81735"
+    ],
+    "severity": "critical"
+  },
+  {
+    "id": "b5a4fe0dc48201f9",
+    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+    "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+    "source": "SecurityWeek",
+    "category": "news",
+    "pubDate": "2026-12-29T17:58:28.000Z",
+    "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.\nThe post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "f6d0bd6af9b215ac",
+    "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+    "link": "https://therecord.media/starlink-hack-vienna-students",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-29T16:45:00.000Z",
+    "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "739dd3f2351d8488",
     "title": "Wyoming declares state of emergency after flood of cyberattacks",
     "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
@@ -51,6 +130,17 @@
     "category": "news",
     "pubDate": "2026-12-29T15:45:00.000Z",
     "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "32a89286cd29dfe9",
+    "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+    "link": "https://isc.sans.edu/diary/rss/33660",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-29T15:39:31.000Z",
+    "summary": "",
     "cveIds": [],
     "severity": "normal"
   },
@@ -205,6 +295,30 @@
     "category": "news",
     "pubDate": "2026-12-29T12:03:05.000Z",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Em",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "d93225689c761ac0",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "category": "advisory",
+    "pubDate": "2026-12-29T12:00:00.000Z",
+    "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability\nCVE-2026-52",
+    "cveIds": [
+      "CVE-2020-15175"
+    ],
+    "severity": "cve"
+  },
+  {
+    "id": "605100386dbc99ee",
+    "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
+    "link": "https://isc.sans.edu/diary/rss/33658",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2026-12-29T11:22:43.000Z",
+    "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
     "cveIds": [],
     "severity": "normal"
   },
@@ -1481,20 +1595,6 @@
     "severity": "critical"
   },
   {
-    "id": "f4d5056330572427",
-    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "source": "CISA",
-    "category": "advisory",
-    "pubDate": "2026-12-23T12:00:00.000Z",
-    "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. \nCVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability \nCVE-2026-144980 Six Apart Mo",
-    "cveIds": [
-      "CVE-2026-125615",
-      "CVE-2026-144980"
-    ],
-    "severity": "cve"
-  },
-  {
     "id": "9b0c765aee62dbf3",
     "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
     "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
@@ -1669,138 +1769,6 @@
     "category": "advisory",
     "pubDate": "2026-12-23T02:00:02.000Z",
     "summary": "",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "93c902b0e029381c",
-    "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
-    "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-    "source": "Palo Alto Unit 42",
-    "category": "vendor",
-    "pubDate": "2026-12-22T23:00:48.000Z",
-    "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers.\nThe post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 a",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "51f151ad4a65d35d",
-    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-22T22:32:06.000Z",
-    "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "27073030255c6fe8",
-    "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-22T22:27:55.000Z",
-    "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "ffa48b80d66d9f9a",
-    "title": "Identity Security 2027: Four Predictions and Recommendations",
-    "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-22T21:30:16.000Z",
-    "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "084bd074643d6dae",
-    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-22T21:25:12.000Z",
-    "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "b872206fd0433ccc",
-    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-    "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-22T19:22:06.000Z",
-    "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "8f586e49341d874e",
-    "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-    "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-22T18:51:00.000Z",
-    "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifica",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "2011bb0ebc6def17",
-    "title": "German police investigate teen behind AI-built Prime Market drug platform",
-    "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-    "source": "BleepingComputer",
-    "category": "news",
-    "pubDate": "2026-12-22T18:50:58.000Z",
-    "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "a93e102c773ad9a3",
-    "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-    "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-22T18:14:00.000Z",
-    "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "b0131a4859cc532a",
-    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-22T17:42:41.000Z",
-    "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organizat",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "3e9c6ee4d1003fd5",
-    "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-    "link": "https://therecord.media/uk-labor-party-data-breach",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-22T17:39:00.000Z",
-    "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "4e3d83064b283916",
-    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-    "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-22T17:31:20.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) e",
     "cveIds": [],
     "severity": "normal"
   }
