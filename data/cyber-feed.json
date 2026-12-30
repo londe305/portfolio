@@ -1,5 +1,38 @@
 [
   {
+    "id": "0def7276f8308b72",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-30T05:18:45.000Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citin",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "00f96adf4335455d",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-30T02:38:42.000Z",
+    "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, t",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "878a53f7d9e36286",
+    "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+    "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+    "source": "Dark Reading",
+    "category": "news",
+    "pubDate": "2026-12-30T02:00:00.000Z",
+    "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "46ddb5d571c310ca",
     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
     "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -1736,40 +1769,5 @@
     "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.\nThe post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek.",
     "cveIds": [],
     "severity": "critical"
-  },
-  {
-    "id": "9a35b8d8d09e3bea",
-    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-    "source": "Microsoft Security Blog",
-    "category": "vendor",
-    "pubDate": "2026-12-23T03:35:12.000Z",
-    "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.\nThe post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microso",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "85955e3491444df4",
-    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-    "source": "Microsoft Security Blog",
-    "category": "vendor",
-    "pubDate": "2026-12-23T02:43:08.000Z",
-    "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.\nThe post Defending against a critical JSON.parse vulnerability in Node.js appea",
-    "cveIds": [
-      "CVE-2026-143945"
-    ],
-    "severity": "critical"
-  },
-  {
-    "id": "7e57e0a631b6d35b",
-    "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-    "link": "https://isc.sans.edu/diary/rss/33652",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-23T02:00:02.000Z",
-    "summary": "",
-    "cveIds": [],
-    "severity": "normal"
   }
 ]
