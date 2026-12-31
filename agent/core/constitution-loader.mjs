@@ -18,13 +18,15 @@ export async function loadPortfolioConstitution() {
   return content;
 }
 
-export async function createAgentContext(agentName) {
+export async function createAgentContext(agentName, constitution = null, securityGuard = null, executionId = null) {
   if (!agentName || typeof agentName !== 'string') {
     throw new TypeError('Le nom de l\'agent est requis.');
   }
   return {
     agentName,
     constitutionPath: PORTFOLIO_CONSTITUTION_PATH,
-    constitution: await loadPortfolioConstitution()
+    constitution: constitution || await loadPortfolioConstitution(),
+    securityGuard,
+    executionId
   };
 }

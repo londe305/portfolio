@@ -3,6 +3,13 @@
     "TITAN_AI_CONSTITUTION.md",
     "agent/prompts/portfolio-constitution.md"
   ],
+  "protectedDirectories": [
+    ".git",
+    "agent/policies"
+  ],
+  "requiresApprovalResources": [
+    ".github/workflows"
+  ],
   "automaticModification": "forbidden",
   "deletion": "forbidden",
   "exception": "validation humaine obligatoire"
