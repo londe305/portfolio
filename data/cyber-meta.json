@@ -1,36 +1,36 @@
 {
-  "lastRun": "2026-07-24T03:25:37.540Z",
-  "totalItems": 247,
+  "lastRun": "2026-12-31T12:45:46.465Z",
+  "totalItems": 5,
   "sources": [
     {
       "name": "The Hacker News",
-      "ok": true,
-      "itemCount": 20,
-      "error": null
+      "ok": false,
+      "itemCount": 0,
+      "error": "self-signed certificate in certificate chain"
     },
     {
       "name": "BleepingComputer",
-      "ok": true,
-      "itemCount": 15,
-      "error": null
+      "ok": false,
+      "itemCount": 0,
+      "error": "self-signed certificate in certificate chain"
     },
     {
       "name": "Krebs on Security",
-      "ok": true,
-      "itemCount": 10,
-      "error": null
+      "ok": false,
+      "itemCount": 0,
+      "error": "self-signed certificate in certificate chain"
     },
     {
       "name": "Dark Reading",
-      "ok": true,
-      "itemCount": 20,
-      "error": null
+      "ok": false,
+      "itemCount": 0,
+      "error": "self-signed certificate in certificate chain"
     },
     {
       "name": "SecurityWeek",
-      "ok": true,
-      "itemCount": 10,
-      "error": null
+      "ok": false,
+      "itemCount": 0,
+      "error": "self-signed certificate in certificate chain"
     },
     {
       "name": "CISA",
@@ -52,9 +52,9 @@
     },
     {
       "name": "Microsoft Security Blog",
-      "ok": true,
-      "itemCount": 10,
-      "error": null
+      "ok": false,
+      "itemCount": 0,
+      "error": "self-signed certificate in certificate chain"
     },
     {
       "name": "Palo Alto Unit 42",
@@ -64,21 +64,21 @@
     },
     {
       "name": "Cisco Talos",
-      "ok": true,
-      "itemCount": 15,
-      "error": null
+      "ok": false,
+      "itemCount": 0,
+      "error": "self-signed certificate in certificate chain"
     },
     {
       "name": "SANS ISC",
-      "ok": true,
-      "itemCount": 10,
-      "error": null
+      "ok": false,
+      "itemCount": 0,
+      "error": "self-signed certificate in certificate chain"
     },
     {
       "name": "The Record",
-      "ok": true,
-      "itemCount": 5,
-      "error": null
+      "ok": false,
+      "itemCount": 0,
+      "error": "self-signed certificate in certificate chain"
     }
   ]
 }

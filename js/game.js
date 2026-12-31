@@ -28,11 +28,22 @@ export function initGame() {
       particles = [], flashTime = 0, lastOmittedObstacle = null;
 
   function loadHighScore() {
-    const saved = localStorage.getItem('dinoHighScore');
-    return saved ? parseInt(saved, 10) : 0;
+    try {
+      const saved = localStorage.getItem('dinoHighScore');
+      const value = saved ? Number.parseInt(saved, 10) : 0;
+      return Number.isFinite(value) && value >= 0 ? value : 0;
+    } catch {
+      return 0;
+    }
   }
   function saveHighScore() {
-    if (score > highScore) { highScore = score; localStorage.setItem('dinoHighScore', score); }
+    if (score <= highScore) return;
+    highScore = score;
+    try {
+      localStorage.setItem('dinoHighScore', String(score));
+    } catch {
+      // Le meilleur score reste disponible dans la session courante.
+    }
   }
   highScore = loadHighScore();
 
@@ -225,11 +236,24 @@ export function initGame() {
 
   // Contrôles clavier
   window.addEventListener('keydown', (e) => {
-    if (e.code === 'Space' || e.code === 'ArrowUp') { e.preventDefault(); jump(); }
+    if (e.code !== 'Space' && e.code !== 'ArrowUp') return;
+    if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.target.isContentEditable) return;
+
+    const section = canvas.closest('#jeu');
+    const rect = section?.getBoundingClientRect();
+    const isVisible = rect && rect.top < window.innerHeight && rect.bottom > 0;
+    const hasGameFocus = section?.contains(document.activeElement);
+    if (!isVisible || (!hasGameFocus && document.activeElement !== document.body)) return;
+
+    e.preventDefault();
+    jump();
   });
 
   // Contrôles tactiles/souris sur le canvas (compatible mobile)
-  canvas.addEventListener('pointerdown', jump);
+  canvas.addEventListener('pointerdown', () => {
+    canvas.focus({ preventScroll: true });
+    jump();
+  });
   canvas.addEventListener('touchstart',  (e) => { e.preventDefault(); jump(); }, { passive: false });
 
   // Boutons UI

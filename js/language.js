@@ -545,7 +545,12 @@ export const translations = {
 };
 
 export function getStoredLanguage(){
-  const lang = localStorage.getItem('portfolioLang');
+  let lang = null;
+  try {
+    lang = localStorage.getItem('portfolioLang');
+  } catch {
+    // Le stockage peut être indisponible (mode privé, navigation restreinte).
+  }
   if (lang && ['fr','en'].includes(lang)) return lang;
   const browser = navigator.language?.slice(0,2).toLowerCase();
   return ['fr','en'].includes(browser) ? browser : 'fr';
@@ -554,7 +559,11 @@ export function getStoredLanguage(){
 export function setLanguage(lang){
   if (!translations[lang]) return;
   document.documentElement.lang = lang;
-  localStorage.setItem('portfolioLang', lang);
+  try {
+    localStorage.setItem('portfolioLang', lang);
+  } catch {
+    // La langue reste active pour la session même si le stockage échoue.
+  }
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lang === lang);
   });
