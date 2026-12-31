@@ -15,6 +15,7 @@ import { initProjects, closeModal as closeBlogModal } from './projects.js';
 import { initLightbox, initNetworkCanvas } from './ui.js';
 import { initCyberveille } from './cyberveille.js';
 import { initGame } from './game.js';
+import { initDocumentViewer, closeDocViewer } from './documentViewer.js';
 
 /* Component name → DOM mount point id (see index.html). */
 const COMPONENTS = [
@@ -52,6 +53,29 @@ function safeInit(label, fn) {
   catch (err) { console.error(`[main] Échec de l'initialisation "${label}":`, err); }
 }
 
+function bindEscapeHandler() {
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    closeBlogModal();
+    closeDocViewer();
+    document.dispatchEvent(new Event('portfolio-close-difficulty'));
+    closeMenu();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Tab') return;
+    const modal = document.querySelector('.modal.open, #lightbox:not(.hidden)');
+    if (!modal) return;
+    const focusable = [...modal.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+      .filter(el => !el.hidden && el.getClientRects().length);
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable.at(-1);
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+}
+
 /* Background canvas + click delegation work immediately, even
    before components are injected — start them right away so the
    page feels alive as soon as possible. */
@@ -67,14 +91,8 @@ async function bootstrap() {
   safeInit('projects', initProjects);
   safeInit('cyberveille', initCyberveille);
   safeInit('game', initGame);
-
-  /* Escape closes whichever overlay is open (blog article, game difficulty, mobile menu). */
-  document.addEventListener('keydown', (e) => {
-    if (e.key !== 'Escape') return;
-    closeBlogModal();
-    document.getElementById('diff-modal')?.classList.add('hidden');
-    closeMenu();
-  });
+  safeInit('document-viewer', initDocumentViewer);
+  bindEscapeHandler();
 }
 
 bootstrap();

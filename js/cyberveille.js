@@ -10,6 +10,8 @@
    est servi par le même serveur statique que le reste du site.
 ===================================================== */
 
+import { safeStorage } from './utils.js';
+
 const FEED_URL = 'data/cyber-feed.json';
 const META_URL = 'data/cyber-meta.json';
 const RECENT_KEY = 'cyberveilleRecent';
@@ -21,6 +23,21 @@ const state = {
   excludedSources: new Set(),
   criticalOnly: true
 };
+
+function isSafeHttpUrl(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' || url.protocol === 'http:';
+  } catch {
+    return false;
+  }
+}
+
+function isValidItem(item) {
+  return item && typeof item.title === 'string' && typeof item.source === 'string'
+    && typeof item.summary === 'string' && isSafeHttpUrl(item.link)
+    && Number.isFinite(new Date(item.pubDate).getTime());
+}
 
 /* ---- Utilitaires date ---- */
 
@@ -54,17 +71,15 @@ async function fetchJSON(url) {
 /* ---- "Consultés récemment" (localStorage) ---- */
 
 function getRecent() {
-  try { return JSON.parse(localStorage.getItem(RECENT_KEY)) || []; }
-  catch { return []; }
+  return safeStorage.getJSON(RECENT_KEY, []);
 }
 
 function recordRecent(item) {
-  try {
-    const list = getRecent().filter(r => r.link !== item.link);
-    list.unshift({ title: item.title, link: item.link, source: item.source });
-    localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(0, RECENT_MAX)));
-    renderRecent();
-  } catch { /* quota dépassé ou localStorage indisponible — on ignore */ }
+  if (!isSafeHttpUrl(item.link)) return;
+  const list = getRecent().filter(r => r.link !== item.link);
+  list.unshift({ title: item.title, link: item.link, source: item.source });
+  safeStorage.setJSON(RECENT_KEY, list.slice(0, RECENT_MAX));
+  renderRecent();
 }
 
 function renderRecent() {
@@ -77,6 +92,7 @@ function renderRecent() {
   }
   container.innerHTML = '';
   list.forEach(item => {
+    if (!isSafeHttpUrl(item.link)) return;
     const a = document.createElement('a');
     a.className = 'cv-recent-item';
     a.href = item.link;
@@ -95,12 +111,25 @@ function buildCard(item) {
 
   const meta = document.createElement('div');
   meta.className = 'cv-card-meta';
-  meta.innerHTML = `<span class="cv-source">${item.source}</span><span class="cv-date">${new Date(item.pubDate).toLocaleDateString('fr-FR')}</span>`;
+  const source = document.createElement('span');
+  source.className = 'cv-source';
+  source.textContent = item.source;
+  const date = document.createElement('span');
+  date.className = 'cv-date';
+  date.textContent = new Date(item.pubDate).toLocaleDateString('fr-FR');
+  meta.append(source, date);
   if (item.severity === 'critical') {
-    meta.innerHTML += '<span class="cv-badge critical">🚨 CRITIQUE</span>';
+    const badge = document.createElement('span');
+    badge.className = 'cv-badge critical';
+    badge.textContent = '🚨 CRITIQUE';
+    meta.appendChild(badge);
   }
-  (item.cveIds || []).forEach(cve => {
-    meta.innerHTML += `<span class="cv-badge cve">${cve}</span>`;
+  (Array.isArray(item.cveIds) ? item.cveIds : []).forEach(cve => {
+    if (!/^CVE-\d{4}-\d{4,7}$/i.test(cve)) return;
+    const badge = document.createElement('span');
+    badge.className = 'cv-badge cve';
+    badge.textContent = cve;
+    meta.appendChild(badge);
   });
 
   const link = document.createElement('a');
@@ -259,7 +288,12 @@ export async function initCyberveille() {
       return;
     }
 
-    state.items = [...items].sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
+    state.items = items.filter(isValidItem).sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
+    if (!state.items.length) {
+      renderFallback();
+      renderRecent();
+      return;
+    }
 
     const todayKey = dayKey(new Date().toISOString());
     state.dayFilter = state.items.some(item => dayKey(item.pubDate) === todayKey) ? todayKey : null;
