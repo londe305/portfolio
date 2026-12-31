@@ -52,7 +52,7 @@ CREATE TABLE IF NOT EXISTS corrections (
   id TEXT PRIMARY KEY,
   execution_id TEXT NOT NULL REFERENCES executions(id),
   finding_id TEXT REFERENCES findings(id),
-  risk TEXT NOT NOT NULL CHECK (risk IN ('LOW','MEDIUM','HIGH','CRITICAL')),
+  risk TEXT NOT NULL CHECK (risk IN ('LOW','MEDIUM','HIGH','CRITICAL')),
   status TEXT NOT NULL CHECK (status IN ('proposed','pending_approval','approved','rejected','failed','applied','blocked')),
   diff_hash TEXT,
   branch_name TEXT,

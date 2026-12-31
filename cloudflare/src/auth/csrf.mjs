@@ -11,7 +11,12 @@ export async function requireCsrf(request, env) {
     throw error;
   }
   const session = await env.TITAN_KV.get(`session:${sessionId}`, 'json');
-  if (!session || token !== session.csrfToken) {
+  const d1Revocation = env.TITAN_DB
+    ? await env.TITAN_DB.prepare(
+      'SELECT revoked_at FROM session_revocations WHERE session_id = ?'
+    ).bind(sessionId).first()
+    : null;
+  if (!session || d1Revocation || token !== session.csrfToken) {
     const error = new Error('Jeton CSRF invalide.');
     error.status = 403;
     throw error;

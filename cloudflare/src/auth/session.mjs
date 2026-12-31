@@ -55,6 +55,18 @@ export async function requireAuthentication(request, env) {
     throw error;
   }
 
+  const revocation = await env.TITAN_KV.get(`revocation:${sessionId}`, 'json');
+  const d1Revocation = env.TITAN_DB
+    ? await env.TITAN_DB.prepare(
+      'SELECT revoked_at, expires_at FROM session_revocations WHERE session_id = ?'
+    ).bind(sessionId).first()
+    : null;
+  if (revocation || d1Revocation) {
+    const error = new Error('Session révoquée.');
+    error.status = 401;
+    throw error;
+  }
+
   const session = await env.TITAN_KV.get(`session:${sessionId}`, 'json');
   if (!session || session.expiresAt <= Date.now() || session.revokedAt) {
     const error = new Error('Session invalide ou expirée.');
@@ -67,10 +79,23 @@ export async function requireAuthentication(request, env) {
 export async function revokeSession(env, sessionId) {
   if (!sessionId) return;
   const session = await env.TITAN_KV.get(`session:${sessionId}`, 'json');
-  if (!session) return;
-  await env.TITAN_KV.put(`session:${sessionId}`, JSON.stringify({
-    ...session,
-    revokedAt: new Date().toISOString()
-  }), { expirationTtl: 60 });
+  const expiresAt = session?.expiresAt || Date.now();
+  const ttlSeconds = Math.max(1, Math.ceil((expiresAt - Date.now()) / 1000));
+  const revocation = {
+    sessionId,
+    revokedAt: new Date().toISOString(),
+    expiresAt
+  };
+  const tombstone = JSON.stringify(revocation);
+  await env.TITAN_KV.put(`revocation:${sessionId}`, tombstone, { expirationTtl: ttlSeconds });
+  if (env.TITAN_DB) {
+    await env.TITAN_DB.prepare(
+      `INSERT INTO session_revocations (session_id, revoked_at, expires_at)
+       VALUES (?, ?, ?)
+       ON CONFLICT(session_id) DO UPDATE SET
+         revoked_at = excluded.revoked_at,
+         expires_at = excluded.expires_at`
+    ).bind(sessionId, revocation.revokedAt, new Date(expiresAt).toISOString()).run();
+  }
   await env.TITAN_KV.delete(`session:${sessionId}`);
 }

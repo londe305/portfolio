@@ -1,3 +1,5 @@
+import { requireChangedRows } from './operation-result.mjs';
+
 export class D1Service {
   constructor(database) {
     this.database = database;
@@ -84,8 +86,17 @@ export class D1Service {
 
   async decideApproval(id, action, actor, body) {
     if (!this.database) throw new Error('D1 non configuré.');
+    if (!['approve', 'reject'].includes(action)) {
+      const error = new Error('Action d\'approbation invalide.');
+      error.status = 400;
+      throw error;
+    }
+    const now = new Date().toISOString();
     const approval = await this.database.prepare(
-      'SELECT * FROM approvals WHERE id = ?'
+      `SELECT a.*, c.execution_id
+       FROM approvals a
+       JOIN corrections c ON c.id = a.correction_id
+       WHERE a.id = ?`
     ).bind(id).first();
     if (!approval) {
       const error = new Error('Approbation inexistante.');
@@ -102,35 +113,57 @@ export class D1Service {
       error.status = 409;
       throw error;
     }
+    if (approval.requested_by && approval.requested_by !== actor) {
+      const error = new Error('Utilisateur non autorisé pour cette approbation.');
+      error.status = 403;
+      throw error;
+    }
     if (new Date(approval.expires_at).getTime() <= Date.now()) {
-      await this.database.prepare(
-        "UPDATE approvals SET status = 'expired', decided_at = ? WHERE id = ?"
-      ).bind(new Date().toISOString(), id).run();
+      const expiredStatements = [
+        this.database.prepare(
+        `UPDATE approvals
+         SET status = 'expired', decided_at = ?
+         WHERE id = ? AND status = 'pending'`
+        ).bind(now, id),
+        this.database.prepare(
+          `INSERT INTO audit_log (execution_id, actor, action, target, result, reason, created_at)
+           VALUES (?, ?, 'expire-approval', ?, 'expired', 'expiration', ?)`
+        ).bind(approval.execution_id, actor, id, now)
+      ];
+      const expiredResults = await this.database.batch(expiredStatements);
+      requireChangedRows(expiredResults[0], 'expiration approval');
+      requireChangedRows(expiredResults[1], 'expiration audit');
       const error = new Error('Approbation expirée.');
       error.status = 410;
       throw error;
     }
     const status = action === 'approve' ? 'approved' : 'rejected';
-    await this.database.prepare(
-      `UPDATE approvals
-       SET status = ?, approved_by = ?, decided_at = ?
-       WHERE id = ? AND status = 'pending' AND diff_hash = ?`
-    ).bind(status, actor, new Date().toISOString(), id, body.diffHash).run();
-    await this.database.prepare(
-      'UPDATE corrections SET status = ?, updated_at = ? WHERE id = ?'
-    ).bind(status === 'approved' ? 'approved' : 'rejected', new Date().toISOString(), approval.correction_id).run();
-    await this.database.prepare(
-      `INSERT INTO audit_log (execution_id, actor, action, target, result, reason, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?)`
-    ).bind(
-      null,
-      actor,
-      status === 'approved' ? 'approve-correction' : 'reject-correction',
-      approval.correction_id,
-      status,
-      null,
-      new Date().toISOString()
-    ).run();
+    const statements = [
+      this.database.prepare(
+        `UPDATE approvals
+         SET status = ?, approved_by = ?, decided_at = ?
+         WHERE id = ? AND status = 'pending' AND diff_hash = ?`
+      ).bind(status, actor, now, id, body.diffHash),
+      this.database.prepare(
+        'UPDATE corrections SET status = ?, updated_at = ? WHERE id = ?'
+      ).bind(status === 'approved' ? 'approved' : 'rejected', now, approval.correction_id),
+      this.database.prepare(
+        `INSERT INTO audit_log (execution_id, actor, action, target, result, reason, created_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?)`
+      ).bind(
+        approval.execution_id,
+        actor,
+        status === 'approved' ? 'approve-correction' : 'reject-correction',
+        approval.correction_id,
+        status,
+        null,
+        now
+      )
+    ];
+    const results = await this.database.batch(statements);
+    requireChangedRows(results[0], 'approval consumption');
+    requireChangedRows(results[1], 'correction update');
+    requireChangedRows(results[2], 'approval audit');
     return { id, status };
   }
 }
