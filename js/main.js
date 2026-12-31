@@ -16,6 +16,7 @@ import { initLightbox, initNetworkCanvas } from './ui.js';
 import { initCyberveille } from './cyberveille.js';
 import { initGame } from './game.js';
 import { initDocumentViewer, closeDocViewer } from './documentViewer.js';
+import { initTitanDashboard } from './titan-dashboard.js';
 
 /* Component name → DOM mount point id (see index.html). */
 const COMPONENTS = [
@@ -29,6 +30,7 @@ const COMPONENTS = [
   ['veille',          'veille-mount'],
   ['cyberveille',     'cyberveille-mount'],
   ['blogs',           'blogs-mount'],
+  ['titan-dashboard', 'titan-dashboard-mount'],
   ['contact',         'contact-mount'],
   ['game',            'game-mount'],
   ['footer',          'footer-mount'],
@@ -92,6 +94,7 @@ async function bootstrap() {
   safeInit('cyberveille', initCyberveille);
   safeInit('game', initGame);
   safeInit('document-viewer', initDocumentViewer);
+  safeInit('titan-dashboard', initTitanDashboard);
   bindEscapeHandler();
 }
 

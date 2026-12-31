@@ -135,7 +135,7 @@ function initScrollSpy() {
   if (typeof IntersectionObserver === 'undefined') return;
   scrollSpyObserver?.disconnect();
 
-  const sectionIds = ['home', 'apropos', 'alternance', 'projets', 'certifications', 'veille', 'cyberveille', 'blogs', 'contact', 'jeu'];
+  const sectionIds = ['home', 'apropos', 'alternance', 'projets', 'certifications', 'veille', 'cyberveille', 'blogs', 'titan', 'contact', 'jeu'];
   const spy = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {

@@ -1,0 +1,26 @@
+.titan-section{background:var(--bg);position:relative}
+.titan-status-bar{display:flex;align-items:center;gap:.55rem;margin-bottom:1.25rem;padding:.65rem .85rem;border:1px solid var(--border);border-radius:10px;background:rgba(10,17,34,.72);font-size:.82rem;color:var(--muted2)}
+.titan-status-dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--muted);box-shadow:0 0 10px currentColor}
+.titan-status-bar.available .titan-status-dot{background:#34d399}
+.titan-status-bar.unavailable .titan-status-dot,.titan-status-bar.error .titan-status-dot{background:#ff6b35}
+.titan-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.85rem;margin-bottom:1.25rem}
+.titan-stat{display:flex;flex-direction:column;gap:.35rem;margin:0}
+.titan-stat span{font-size:.74rem;color:var(--muted)}
+.titan-stat strong{font-family:'JetBrains Mono',monospace;font-size:1.45rem;color:var(--c)}
+.titan-actions{display:flex;gap:.65rem;flex-wrap:wrap;margin-bottom:1.25rem}
+.titan-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.titan-panel{margin:0}
+.titan-agent-list,.titan-report-detail,.titan-corrections>div{display:flex;flex-direction:column;gap:.65rem}
+.titan-agent{border:1px solid var(--border);border-radius:9px;padding:.65rem .75rem}
+.titan-agent-head{display:flex;justify-content:space-between;gap:.5rem;margin-bottom:.35rem}
+.titan-agent-name{font-family:'JetBrains Mono',monospace;color:var(--c);font-size:.78rem}
+.titan-agent-status{font-size:.72rem;color:var(--muted)}
+.titan-agent-meta{font-size:.75rem;color:var(--muted2);line-height:1.5}
+.titan-empty{font-size:.8rem;color:var(--muted);font-style:italic}
+.titan-corrections{margin-top:1rem}
+.titan-report-item{padding:.65rem .75rem;border:1px solid var(--border);border-radius:9px;font-size:.78rem;color:var(--muted2)}
+.titan-report-item strong{display:block;color:var(--text);margin-bottom:.25rem}
+.titan-report-item pre{white-space:pre-wrap;word-break:break-word;font-family:'JetBrains Mono',monospace;font-size:.72rem;margin-top:.5rem}
+@media(max-width:900px){.titan-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.titan-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.titan-stats{grid-template-columns:1fr}.titan-actions{flex-direction:column}.titan-actions .game-btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.titan-status-dot{box-shadow:none}}

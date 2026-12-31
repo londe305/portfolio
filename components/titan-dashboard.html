@@ -1,0 +1,48 @@
+<section id="titan" class="titan-section">
+  <div class="container">
+    <div class="sec-tag">🤖 TITAN AI</div>
+    <h2 class="sec-title" data-i18n="titan.title">Centre de contrôle TITAN</h2>
+    <p class="sec-sub" data-i18n="titan.sub">Supervision des audits, agents et corrections.</p>
+
+    <div class="titan-status-bar" id="titan-status" role="status" aria-live="polite">
+      <span class="titan-status-dot"></span>
+      <span data-i18n="titan.backend.check">Vérification du backend…</span>
+    </div>
+
+    <div class="titan-stats" aria-label="Statistiques TITAN">
+      <article class="card titan-stat"><span data-i18n="titan.stats.health">Santé technique</span><strong id="titan-health">—</strong></article>
+      <article class="card titan-stat"><span data-i18n="titan.stats.issues">Problèmes</span><strong id="titan-issues">—</strong></article>
+      <article class="card titan-stat"><span data-i18n="titan.stats.corrections">Corrections proposées</span><strong id="titan-corrections">—</strong></article>
+      <article class="card titan-stat"><span data-i18n="titan.stats.prs">Pull Requests</span><strong id="titan-prs">—</strong></article>
+    </div>
+
+    <div class="titan-actions" aria-label="Commandes TITAN">
+      <button type="button" class="game-btn" data-titan-action="audit" data-i18n="titan.action.audit">Lancer un audit</button>
+      <button type="button" class="game-btn" data-titan-action="diagnostic" data-i18n="titan.action.diagnostic">Diagnostic</button>
+      <button type="button" class="game-btn" data-titan-action="dry-run" data-i18n="titan.action.dryRun">Dry-run correction</button>
+      <button type="button" class="game-btn" data-titan-action="reports" data-i18n="titan.action.reports">Consulter les rapports</button>
+    </div>
+
+    <div class="titan-grid">
+      <section class="card titan-panel">
+        <h2 data-i18n="titan.agents.title">Agents spécialisés</h2>
+        <div id="titan-agent-list" class="titan-agent-list">
+          <p class="titan-empty" data-i18n="titan.empty.backend">Backend non configuré : aucune donnée agent disponible.</p>
+        </div>
+      </section>
+      <section class="card titan-panel">
+        <h2 data-i18n="titan.reports.title">Dernier rapport</h2>
+        <div id="titan-report-detail" class="titan-report-detail">
+          <p class="titan-empty" data-i18n="titan.empty.reports">Aucun rapport disponible.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="card titan-panel titan-corrections">
+      <h2 data-i18n="titan.corrections.title">Corrections et Pull Requests</h2>
+      <div id="titan-corrections-list">
+        <p class="titan-empty" data-i18n="titan.empty.corrections">Aucune correction disponible.</p>
+      </div>
+    </section>
+  </div>
+</section>
