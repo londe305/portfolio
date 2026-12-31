@@ -1,0 +1,11 @@
+CREATE INDEX IF NOT EXISTS idx_reports_execution ON reports(execution_id);
+CREATE INDEX IF NOT EXISTS idx_agents_execution ON agents(execution_id);
+CREATE INDEX IF NOT EXISTS idx_findings_execution ON findings(execution_id);
+CREATE INDEX IF NOT EXISTS idx_findings_severity ON findings(severity);
+CREATE INDEX IF NOT EXISTS idx_corrections_execution ON corrections(execution_id);
+CREATE INDEX IF NOT EXISTS idx_corrections_status ON corrections(status);
+CREATE INDEX IF NOT EXISTS idx_approvals_correction ON approvals(correction_id);
+CREATE INDEX IF NOT EXISTS idx_approvals_status ON approvals(status);
+CREATE INDEX IF NOT EXISTS idx_pull_requests_correction ON pull_requests(correction_id);
+CREATE INDEX IF NOT EXISTS idx_audit_log_execution ON audit_log(execution_id);
+CREATE INDEX IF NOT EXISTS idx_audit_log_created ON audit_log(created_at);

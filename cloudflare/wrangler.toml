@@ -1,0 +1,40 @@
+name = "titan-api"
+main = "src/index.mjs"
+compatibility_date = "2026-12-31"
+
+[vars]
+TITAN_ENV = "development"
+TITAN_ALLOWED_ORIGIN = "http://localhost:8080"
+TITAN_ACCESS_TEAM_DOMAIN = ""
+TITAN_ACCESS_AUDIENCE = ""
+TITAN_ACCESS_CERTS_URL = ""
+TITAN_ADMIN_EMAILS = ""
+
+[[d1_databases]]
+binding = "TITAN_DB"
+database_name = "titan-development"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[[kv_namespaces]]
+binding = "TITAN_KV"
+id = "00000000000000000000000000000000"
+
+[env.staging]
+name = "titan-api-staging"
+
+[env.staging.vars]
+TITAN_ENV = "staging"
+TITAN_ALLOWED_ORIGIN = "https://londe305.github.io"
+TITAN_ACCESS_TEAM_DOMAIN = ""
+TITAN_ACCESS_AUDIENCE = ""
+TITAN_ACCESS_CERTS_URL = ""
+TITAN_ADMIN_EMAILS = ""
+
+[[env.staging.d1_databases]]
+binding = "TITAN_DB"
+database_name = "titan-staging"
+database_id = "00000000-0000-0000-0000-000000000001"
+
+[[env.staging.kv_namespaces]]
+binding = "TITAN_KV"
+id = "00000000000000000000000000000001"
