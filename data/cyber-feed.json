@@ -1,5 +1,60 @@
 [
   {
+    "id": "d5dcffe004b1997e",
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-31T02:17:50.000Z",
+    "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "f4e48ab6d466988a",
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-31T01:18:44.000Z",
+    "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\n\nNo lo",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "928245ecb2eb8dae",
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2026-12-31T01:14:13.000Z",
+    "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "22494c23da082e3b",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2026-12-30T22:47:28.000Z",
+    "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "baa8130d8f5e7424",
+    "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+    "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "source": "The Record",
+    "category": "news",
+    "pubDate": "2026-12-30T22:00:00.000Z",
+    "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
     "id": "45dff08e7cdfad2c",
     "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
     "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
@@ -7,6 +62,17 @@
     "category": "vendor",
     "pubDate": "2026-12-30T21:00:43.000Z",
     "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits.\nThe post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42.",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "5a0d4f04878480ca",
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+    "source": "Microsoft Security Blog",
+    "category": "vendor",
+    "pubDate": "2026-12-30T21:00:00.000Z",
+    "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week.\n",
     "cveIds": [],
     "severity": "normal"
   },
@@ -1605,61 +1671,6 @@
     "category": "news",
     "pubDate": "2026-12-24T06:29:15.000Z",
     "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.\nThe post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWe",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "c3b19866b4e38964",
-    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-    "source": "The Hacker News",
-    "category": "news",
-    "pubDate": "2026-12-24T05:48:28.000Z",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of acti",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "3b653e803c63686d",
-    "title": "2026 Wrapped: Unit 42 Insights Edition",
-    "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
-    "source": "Palo Alto Unit 42",
-    "category": "vendor",
-    "pubDate": "2026-12-23T23:00:36.000Z",
-    "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. \nThe post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "330d95eb94a7d084",
-    "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-    "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-    "source": "Dark Reading",
-    "category": "news",
-    "pubDate": "2026-12-23T22:51:14.000Z",
-    "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-    "cveIds": [],
-    "severity": "critical"
-  },
-  {
-    "id": "a6dd26e2925d3123",
-    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-    "source": "Microsoft Security Blog",
-    "category": "vendor",
-    "pubDate": "2026-12-23T22:22:29.000Z",
-    "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.\nThe post Behind the prompts: What agentic attackers",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "bbafc4e6bd923696",
-    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-    "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-    "source": "The Record",
-    "category": "news",
-    "pubDate": "2026-12-23T21:25:00.000Z",
-    "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
     "cveIds": [],
     "severity": "normal"
   }
