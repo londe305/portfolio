@@ -1,6 +1,8 @@
 node_modules/
 agent/memory/private/
 agent/reports/private/
+agent/corrections/private/
+agent/approvals/private/
 .env
 .env.*
 !.env.example

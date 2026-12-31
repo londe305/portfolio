@@ -108,7 +108,7 @@ export class SecurityGuard {
 
   async evaluate(operation, request = {}) {
     if (!OPERATION_TYPES.has(operation)) {
-      return this.#deny(operation, request.target, 'Type d\'operation non autorise.');
+      return this.#deny(operation, request.agent || 'unknown', request.target, 'Type d\'operation non autorise.');
     }
 
     const policy = await this.policyPromise;

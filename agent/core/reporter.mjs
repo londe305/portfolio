@@ -13,7 +13,9 @@ export class Reporter {
     proposedActions = [],
     tests = [],
     result = 'completed',
-    usage = null
+    usage = null,
+    healthScore = null,
+    agentResults = []
   } = {}) {
     return {
       executionId: this.executionId,
@@ -27,7 +29,9 @@ export class Reporter {
       tests,
       result,
       durationMs: Date.now() - this.startedAt,
-      usage
+      usage,
+      healthScore,
+      agentResults
     };
   }
 }

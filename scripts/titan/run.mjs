@@ -1,12 +1,34 @@
 import path from 'node:path';
-import { runAnalysisCycle } from '../../agent/core/orchestrator.mjs';
-import { AIClient } from '../../agent/core/ai-client.mjs';
+import { runAnalysisCycle, runDryRunFix } from '../../agent/core/orchestrator.mjs';
 
 const argument = process.argv.find(value => value.startsWith('--mode='));
 const mode = argument?.split('=', 2)[1] || 'diagnostic';
 
-if (!['audit', 'diagnostic'].includes(mode)) {
+if (!['audit', 'diagnostic', 'dry-run-fix', 'fix'].includes(mode)) {
   console.error(`Mode invalide: ${mode}`);
+  process.exit(2);
+}
+
+if (mode === 'dry-run-fix') {
+  try {
+    const result = await runDryRunFix({
+      repositoryRoot: path.resolve(process.cwd()),
+      executionId: crypto.randomUUID()
+    });
+    console.log(JSON.stringify(result.report, null, 2));
+  } catch (error) {
+    console.error(JSON.stringify({ mode, error: error.message }, null, 2));
+    process.exit(1);
+  }
+  process.exit(0);
+}
+
+if (mode === 'fix') {
+  console.error(JSON.stringify({
+    mode,
+    error: 'Le mode fix nécessite une validation humaine explicite et une correction cible.',
+    suggestion: 'Utiliser --mode=dry-run-fix avant toute correction réelle.'
+  }, null, 2));
   process.exit(2);
 }
 

@@ -19,6 +19,11 @@ export function registerCoreTools({ repositoryRoot, reporter }) {
       const root = path.resolve(repositoryRoot);
       const target = path.resolve(root, directory);
       if (!target.startsWith(`${root}${path.sep}`) && target !== root) throw new Error('Chemin hors depot.');
+      const normalized = path.relative(root, target).replace(/\\/g, '/');
+      if (normalized === '.git' || normalized.startsWith('.git/') ||
+          normalized === '.env' || normalized.includes('private')) {
+        throw new Error('Inspection sensible refusee.');
+      }
       return readdir(target, { withFileTypes: true }).then(entries =>
         entries.map(entry => ({ name: entry.name, isDirectory: entry.isDirectory() }))
       );
@@ -34,6 +39,11 @@ export function registerCoreTools({ repositoryRoot, reporter }) {
       const root = path.resolve(repositoryRoot);
       const target = path.resolve(root, file);
       if (!target.startsWith(`${root}${path.sep}`) && target !== root) throw new Error('Chemin hors depot.');
+      const normalized = path.relative(root, target).replace(/\\/g, '/');
+      if (normalized === '.env' || normalized.startsWith('.env.') ||
+          normalized.startsWith('.git/') || normalized.includes('private')) {
+        throw new Error('Lecture sensible refusee.');
+      }
       return readFile(target, 'utf8');
     }
   });
@@ -79,6 +89,7 @@ export async function executeTool(name, args = {}, { maxCalls = Number(process.e
   if (toolCallCount >= maxCalls) throw new Error('Limite d appels d outils atteinte.');
   const tool = tools.get(name);
   if (!tool) throw new Error(`Outil interdit: ${name}`);
+  if (!tool.permissions.includes('read')) throw new Error(`Permission refusée pour l outil: ${name}`);
   const validated = validateArguments(args, tool.argumentsSchema);
   toolCallCount++;
   try {

@@ -44,6 +44,11 @@ export class Executor {
     }
   }
 
+  setBranchName(branchName) {
+    if (!branchName) throw new TypeError('branchName est requis.');
+    this.branchName = branchName;
+  }
+
   async #prepare(operation, target, destination = undefined) {
     await this.assertDedicatedBranch();
     return this.guard.assertAllowed(operation, {

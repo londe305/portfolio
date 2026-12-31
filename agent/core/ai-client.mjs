@@ -28,6 +28,8 @@ export class AIClient {
   async createResponse({
     systemPrompt,
     userPrompt,
+    input,
+    previousResponseId,
     tools = [],
     maxTokens = this.maxTokens,
     signal = undefined
@@ -42,9 +44,10 @@ export class AIClient {
       : controller.signal;
 
     let lastError;
-    for (let attempt = 0; attempt <= this.maxRetries; attempt++) {
-      try {
-        const response = await this.fetchImpl(this.endpoint, {
+    try {
+      for (let attempt = 0; attempt <= this.maxRetries; attempt++) {
+        try {
+          const response = await this.fetchImpl(this.endpoint, {
           method: 'POST',
           headers: {
             Authorization: `Bearer ${this.apiKey}`,
@@ -53,30 +56,34 @@ export class AIClient {
           body: JSON.stringify({
             model: this.model,
             instructions: systemPrompt,
-            input: userPrompt,
+            input: input ?? userPrompt,
+            ...(previousResponseId ? { previous_response_id: previousResponseId } : {}),
             max_output_tokens: maxTokens,
             tools
           }),
           signal: combinedSignal
-        });
+          });
 
-        if (!response.ok) {
-          const error = new Error(`OpenAI API HTTP ${response.status}`);
-          error.status = response.status;
-          error.retryable = response.status === 429 || response.status >= 500;
-          throw error;
+          if (!response.ok) {
+            const error = new Error(`OpenAI API HTTP ${response.status}`);
+            error.status = response.status;
+            error.retryable = response.status === 429 || response.status >= 500;
+            throw error;
+          }
+
+          const payload = await response.json();
+          if (!payload || typeof payload !== 'object') throw new Error('Reponse OpenAI invalide.');
+          return payload;
+        } catch (error) {
+          lastError = error;
+          if (attempt >= this.maxRetries || error.name === 'AbortError' || error.retryable === false) break;
+          await new Promise(resolve => setTimeout(resolve, 250 * (attempt + 1)));
         }
-
-        const payload = await response.json();
-        if (!payload || typeof payload !== 'object') throw new Error('Reponse OpenAI invalide.');
-        return payload;
-      } catch (error) {
-        lastError = error;
-        if (attempt >= this.maxRetries || error.name === 'AbortError' || error.retryable === false) break;
-        await new Promise(resolve => setTimeout(resolve, 250 * (attempt + 1)));
       }
+      throw lastError;
+    } finally {
+      clearTimeout(timeout);
     }
-    throw lastError;
   }
 
   extractText(response) {
@@ -91,5 +98,14 @@ export class AIClient {
     });
     if (!texts.length) throw new Error('La reponse OpenAI ne contient aucun texte.');
     return texts.join('\n');
+  }
+
+  extractFunctionCalls(response) {
+    const output = Array.isArray(response?.output) ? response.output : [];
+    return output.filter(item => item?.type === 'function_call').map(item => ({
+      callId: item.call_id,
+      name: item.name,
+      arguments: item.arguments
+    }));
   }
 }

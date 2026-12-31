@@ -16,6 +16,10 @@ export function createMissionPlan(mission, options = {}) {
       .flatMap(rule => rule.specialists)
   )];
 
+  if (/audit|architecture du portfolio|etat.*portfolio|etat.*technique/i.test(normalized)) {
+    specialists.splice(0, specialists.length,
+      'code', 'design', 'security', 'seo', 'cyberwatch', 'language');
+  }
   if (!specialists.length) specialists.push('code');
 
   const risk = /sécurité|securite|permission|workflow|main\.js|navigation\.js|langage|cyberveille/i.test(mission)

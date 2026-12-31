@@ -23,4 +23,4 @@ jobs:
           node-version: "20"
 
       - name: Run TITAN security tests
-        run: node --test agent/tests/security-guard.test.mjs
+        run: node --test agent/tests
