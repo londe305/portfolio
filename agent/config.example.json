@@ -1,0 +1,7 @@
+{
+  "model": "gpt-4o-mini",
+  "maxTokens": 4096,
+  "maxToolCalls": 20,
+  "timeoutMs": 30000,
+  "auditMode": "read-only"
+}

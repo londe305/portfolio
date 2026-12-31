@@ -4,3 +4,8 @@ export { SecurityGuard, GUARD_DECISION } from './core/security-guard.mjs';
 export { Executor } from './core/executor.mjs';
 export { SecurityJournal } from './core/security-journal.mjs';
 export { isProtectedResource, loadProtectedResources } from './core/protected-resources.mjs';
+export { AIClient } from './core/ai-client.mjs';
+export { createMissionPlan } from './core/planner.mjs';
+export { classifyDecision, DECISION_LEVEL } from './core/decision-engine.mjs';
+export { Reporter } from './core/reporter.mjs';
+export { Memory } from './core/memory.mjs';
