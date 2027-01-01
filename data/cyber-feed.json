@@ -1,5 +1,82 @@
 [
   {
+    "id": "639d5646de2aa9cf",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "source": "BleepingComputer",
+    "category": "news",
+    "pubDate": "2027-01-01T13:31:39.000Z",
+    "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "24307db3be0a6132",
+    "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+    "link": "https://isc.sans.edu/diary/rss/33666",
+    "source": "SANS ISC",
+    "category": "advisory",
+    "pubDate": "2027-01-01T13:20:57.000Z",
+    "summary": "Introduction",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "7eb745acd84690a1",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2027-01-01T11:30:00.000Z",
+    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. A",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "90eb99858eda7d6b",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2027-01-01T11:20:28.000Z",
+    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "0897eed15c39174d",
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2027-01-01T10:32:44.000Z",
+    "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.\n\n\"We recently ",
+    "cveIds": [],
+    "severity": "normal"
+  },
+  {
+    "id": "e11e4fb4ad53867b",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2027-01-01T07:02:29.000Z",
+    "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.\n\n\"Attackers exploited a cross-te",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
+    "id": "2d88ff376e3e4e68",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2027-01-01T06:54:38.000Z",
+    "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.\n\nThe company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "8b38d9f6c3104150",
     "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
     "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
@@ -914,17 +991,6 @@
     "category": "advisory",
     "pubDate": "2026-12-27T09:37:43.000Z",
     "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
-    "cveIds": [],
-    "severity": "normal"
-  },
-  {
-    "id": "cde9df20e81ea5dd",
-    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
-    "link": "https://isc.sans.edu/diary/rss/33654",
-    "source": "SANS ISC",
-    "category": "advisory",
-    "pubDate": "2026-12-25T10:15:10.000Z",
-    "summary": "Wireshark has a new, nifty feature: distribution statistics.",
     "cveIds": [],
     "severity": "normal"
   }
