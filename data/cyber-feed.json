@@ -1,5 +1,29 @@
 [
   {
+    "id": "8b38d9f6c3104150",
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2027-01-01T05:47:13.000Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.\n\nThe agency, on Thursday, added CVE-2026-160777 (CVSS v4 score:",
+    "cveIds": [
+      "CVE-2026-160777"
+    ],
+    "severity": "cve"
+  },
+  {
+    "id": "888326b900ea602f",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "source": "The Hacker News",
+    "category": "news",
+    "pubDate": "2027-01-01T02:03:26.000Z",
+    "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make di",
+    "cveIds": [],
+    "severity": "critical"
+  },
+  {
     "id": "11193879d5025729",
     "title": "Virginia declares state of emergency over escalating AI cyberattacks",
     "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
